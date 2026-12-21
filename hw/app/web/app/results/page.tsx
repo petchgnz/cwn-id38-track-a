@@ -176,7 +176,7 @@ function BuildStamp() {
       data-ai-mode={mode}
       data-commit={commit}
       data-vast-instance={showVast ? vast : ''}
-      className="mt-10 border-t border-slate-800 px-6 py-4 font-mono text-xs text-slate-400"
+      className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-800 bg-slate-950/95 px-6 py-2 font-mono text-xs text-slate-400"
     >
       SiteGate · <span>{tag}</span> · AI_MODE=<span>{mode}</span> · commit <span>{commit}</span> ·{' '}
       <span id="sg-stamp-time">{utcStamp(new Date())}</span>

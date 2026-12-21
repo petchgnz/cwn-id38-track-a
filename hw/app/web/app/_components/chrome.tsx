@@ -51,7 +51,7 @@ export function BuildStamp() {
       data-ai-mode={mode}
       data-commit={commit}
       data-vast-instance={showVast ? vast : ''}
-      className="mt-10 border-t border-slate-800 px-6 py-4 font-mono text-xs text-slate-400"
+      className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-800 bg-slate-950/95 px-6 py-2 font-mono text-xs text-slate-400"
     >
       SiteGate · <span>{tag}</span> · AI_MODE=<span>{mode}</span> · commit <span>{commit}</span> ·{' '}
       <span id="sg-stamp-time">{utcStamp(new Date())}</span>
@@ -60,6 +60,13 @@ export function BuildStamp() {
           {' '}· Vast.ai instance <span>{vast || '-'}</span>
         </>
       ) : null}
+      {/* นาฬิกา UTC เดินทุกวินาที (เวลาปัจจุบันในทุกฉากที่อัดภาพ) */}
+      <script
+        dangerouslySetInnerHTML={{
+          __html:
+            "(function(){if(window.__sgClock)return;window.__sgClock=1;setInterval(function(){var e=document.getElementById('sg-stamp-time');if(e)e.textContent=new Date().toISOString().slice(0,19).replace('T',' ')+' UTC';},1000);})();",
+        }}
+      />
     </footer>
   );
 }

@@ -1,0 +1,443 @@
+{
+  "tag": "hw-38a-6aagwb",
+  "split": "validation (split.json val)",
+  "n": 114,
+  "positives_no_hardhat": 37,
+  "conf_threshold": 0.19,
+  "conf_threshold_rule": "argmax f1_no_hardhat of trained model on validation, grid 0.10-0.90 step 0.01; ties -> higher status_agreement -> middle of tied range",
+  "imgsz": 640,
+  "raw_min_conf": 0.1,
+  "iou_nms": 0.7,
+  "max_det": 300,
+  "baseline": {
+    "n": 114,
+    "positives": 37,
+    "tp": 18,
+    "fp": 13,
+    "fn": 19,
+    "recall_no_hardhat": 0.486,
+    "precision_no_hardhat": 0.581,
+    "f1_no_hardhat": 0.529,
+    "status_agreement": 40.4
+  },
+  "trained": {
+    "n": 114,
+    "positives": 37,
+    "tp": 36,
+    "fp": 2,
+    "fn": 1,
+    "recall_no_hardhat": 0.973,
+    "precision_no_hardhat": 0.947,
+    "f1_no_hardhat": 0.96,
+    "status_agreement": 89.5
+  },
+  "delta_f1_no_hardhat": 0.431,
+  "sweep_trained": [
+    {
+      "conf_threshold": 0.1,
+      "f1_no_hardhat": 0.935,
+      "status_agreement": 84.2
+    },
+    {
+      "conf_threshold": 0.11,
+      "f1_no_hardhat": 0.947,
+      "status_agreement": 85.1
+    },
+    {
+      "conf_threshold": 0.12,
+      "f1_no_hardhat": 0.947,
+      "status_agreement": 86.0
+    },
+    {
+      "conf_threshold": 0.13,
+      "f1_no_hardhat": 0.947,
+      "status_agreement": 86.0
+    },
+    {
+      "conf_threshold": 0.14,
+      "f1_no_hardhat": 0.947,
+      "status_agreement": 86.0
+    },
+    {
+      "conf_threshold": 0.15,
+      "f1_no_hardhat": 0.947,
+      "status_agreement": 87.7
+    },
+    {
+      "conf_threshold": 0.16,
+      "f1_no_hardhat": 0.947,
+      "status_agreement": 87.7
+    },
+    {
+      "conf_threshold": 0.17,
+      "f1_no_hardhat": 0.96,
+      "status_agreement": 88.6
+    },
+    {
+      "conf_threshold": 0.18,
+      "f1_no_hardhat": 0.96,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.19,
+      "f1_no_hardhat": 0.96,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.2,
+      "f1_no_hardhat": 0.946,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.21,
+      "f1_no_hardhat": 0.946,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.22,
+      "f1_no_hardhat": 0.946,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.23,
+      "f1_no_hardhat": 0.946,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.24,
+      "f1_no_hardhat": 0.946,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.25,
+      "f1_no_hardhat": 0.946,
+      "status_agreement": 91.2
+    },
+    {
+      "conf_threshold": 0.26,
+      "f1_no_hardhat": 0.946,
+      "status_agreement": 91.2
+    },
+    {
+      "conf_threshold": 0.27,
+      "f1_no_hardhat": 0.946,
+      "status_agreement": 91.2
+    },
+    {
+      "conf_threshold": 0.28,
+      "f1_no_hardhat": 0.959,
+      "status_agreement": 90.4
+    },
+    {
+      "conf_threshold": 0.29,
+      "f1_no_hardhat": 0.959,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.3,
+      "f1_no_hardhat": 0.959,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.31,
+      "f1_no_hardhat": 0.959,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.32,
+      "f1_no_hardhat": 0.959,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.33,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.34,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 90.4
+    },
+    {
+      "conf_threshold": 0.35,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 89.5
+    },
+    {
+      "conf_threshold": 0.36,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 88.6
+    },
+    {
+      "conf_threshold": 0.37,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 88.6
+    },
+    {
+      "conf_threshold": 0.38,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 88.6
+    },
+    {
+      "conf_threshold": 0.39,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 88.6
+    },
+    {
+      "conf_threshold": 0.4,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 88.6
+    },
+    {
+      "conf_threshold": 0.41,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 87.7
+    },
+    {
+      "conf_threshold": 0.42,
+      "f1_no_hardhat": 0.944,
+      "status_agreement": 87.7
+    },
+    {
+      "conf_threshold": 0.43,
+      "f1_no_hardhat": 0.93,
+      "status_agreement": 86.8
+    },
+    {
+      "conf_threshold": 0.44,
+      "f1_no_hardhat": 0.93,
+      "status_agreement": 87.7
+    },
+    {
+      "conf_threshold": 0.45,
+      "f1_no_hardhat": 0.93,
+      "status_agreement": 87.7
+    },
+    {
+      "conf_threshold": 0.46,
+      "f1_no_hardhat": 0.93,
+      "status_agreement": 86.0
+    },
+    {
+      "conf_threshold": 0.47,
+      "f1_no_hardhat": 0.93,
+      "status_agreement": 85.1
+    },
+    {
+      "conf_threshold": 0.48,
+      "f1_no_hardhat": 0.93,
+      "status_agreement": 85.1
+    },
+    {
+      "conf_threshold": 0.49,
+      "f1_no_hardhat": 0.93,
+      "status_agreement": 85.1
+    },
+    {
+      "conf_threshold": 0.5,
+      "f1_no_hardhat": 0.914,
+      "status_agreement": 83.3
+    },
+    {
+      "conf_threshold": 0.51,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 82.5
+    },
+    {
+      "conf_threshold": 0.52,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 80.7
+    },
+    {
+      "conf_threshold": 0.53,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 80.7
+    },
+    {
+      "conf_threshold": 0.54,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 80.7
+    },
+    {
+      "conf_threshold": 0.55,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 80.7
+    },
+    {
+      "conf_threshold": 0.56,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 79.8
+    },
+    {
+      "conf_threshold": 0.57,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 79.8
+    },
+    {
+      "conf_threshold": 0.58,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 78.9
+    },
+    {
+      "conf_threshold": 0.59,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 78.1
+    },
+    {
+      "conf_threshold": 0.6,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 78.1
+    },
+    {
+      "conf_threshold": 0.61,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 77.2
+    },
+    {
+      "conf_threshold": 0.62,
+      "f1_no_hardhat": 0.899,
+      "status_agreement": 77.2
+    },
+    {
+      "conf_threshold": 0.63,
+      "f1_no_hardhat": 0.882,
+      "status_agreement": 77.2
+    },
+    {
+      "conf_threshold": 0.64,
+      "f1_no_hardhat": 0.882,
+      "status_agreement": 77.2
+    },
+    {
+      "conf_threshold": 0.65,
+      "f1_no_hardhat": 0.866,
+      "status_agreement": 75.4
+    },
+    {
+      "conf_threshold": 0.66,
+      "f1_no_hardhat": 0.848,
+      "status_agreement": 75.4
+    },
+    {
+      "conf_threshold": 0.67,
+      "f1_no_hardhat": 0.848,
+      "status_agreement": 75.4
+    },
+    {
+      "conf_threshold": 0.68,
+      "f1_no_hardhat": 0.848,
+      "status_agreement": 73.7
+    },
+    {
+      "conf_threshold": 0.69,
+      "f1_no_hardhat": 0.848,
+      "status_agreement": 73.7
+    },
+    {
+      "conf_threshold": 0.7,
+      "f1_no_hardhat": 0.848,
+      "status_agreement": 72.8
+    },
+    {
+      "conf_threshold": 0.71,
+      "f1_no_hardhat": 0.848,
+      "status_agreement": 72.8
+    },
+    {
+      "conf_threshold": 0.72,
+      "f1_no_hardhat": 0.831,
+      "status_agreement": 71.1
+    },
+    {
+      "conf_threshold": 0.73,
+      "f1_no_hardhat": 0.794,
+      "status_agreement": 70.2
+    },
+    {
+      "conf_threshold": 0.74,
+      "f1_no_hardhat": 0.774,
+      "status_agreement": 69.3
+    },
+    {
+      "conf_threshold": 0.75,
+      "f1_no_hardhat": 0.774,
+      "status_agreement": 69.3
+    },
+    {
+      "conf_threshold": 0.76,
+      "f1_no_hardhat": 0.712,
+      "status_agreement": 68.4
+    },
+    {
+      "conf_threshold": 0.77,
+      "f1_no_hardhat": 0.712,
+      "status_agreement": 65.8
+    },
+    {
+      "conf_threshold": 0.78,
+      "f1_no_hardhat": 0.566,
+      "status_agreement": 61.4
+    },
+    {
+      "conf_threshold": 0.79,
+      "f1_no_hardhat": 0.549,
+      "status_agreement": 61.4
+    },
+    {
+      "conf_threshold": 0.8,
+      "f1_no_hardhat": 0.52,
+      "status_agreement": 60.5
+    },
+    {
+      "conf_threshold": 0.81,
+      "f1_no_hardhat": 0.49,
+      "status_agreement": 59.6
+    },
+    {
+      "conf_threshold": 0.82,
+      "f1_no_hardhat": 0.458,
+      "status_agreement": 57.0
+    },
+    {
+      "conf_threshold": 0.83,
+      "f1_no_hardhat": 0.391,
+      "status_agreement": 54.4
+    },
+    {
+      "conf_threshold": 0.84,
+      "f1_no_hardhat": 0.391,
+      "status_agreement": 50.0
+    },
+    {
+      "conf_threshold": 0.85,
+      "f1_no_hardhat": 0.391,
+      "status_agreement": 44.7
+    },
+    {
+      "conf_threshold": 0.86,
+      "f1_no_hardhat": 0.279,
+      "status_agreement": 44.7
+    },
+    {
+      "conf_threshold": 0.87,
+      "f1_no_hardhat": 0.238,
+      "status_agreement": 40.4
+    },
+    {
+      "conf_threshold": 0.88,
+      "f1_no_hardhat": 0.195,
+      "status_agreement": 36.0
+    },
+    {
+      "conf_threshold": 0.89,
+      "f1_no_hardhat": 0.103,
+      "status_agreement": 36.0
+    },
+    {
+      "conf_threshold": 0.9,
+      "f1_no_hardhat": 0.103,
+      "status_agreement": 33.3
+    }
+  ],
+  "generated_utc": "2026-12-21T21:45:44.974Z"
+}

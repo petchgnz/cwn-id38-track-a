@@ -14,7 +14,7 @@ import { isIP } from 'node:net';
 import type { Pool } from 'pg';
 import { PENDING_NORMAL_SQL } from './http';
 
-const STALE_MS = 30_000;
+const STALE_MS = Number(process.env.TELEMETRY_STALE_MS) || 30_000; // โหมด GPU ตั้งสั้นลงได้ เพื่อให้ฉาก failover เห็น down เร็วขึ้น
 
 interface StatsRow {
   upstream: string;
