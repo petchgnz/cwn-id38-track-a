@@ -1,0 +1,33 @@
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+api_key.conf
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Runtime logs & uploads
+logs/*.log
+data/
+
+# Python / ML artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.pt
+*.onnx
+runs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# generated test fixtures / results
+test/fixtures/out/
+test/smoke-results.json

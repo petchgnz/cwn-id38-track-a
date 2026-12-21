@@ -1,0 +1,22 @@
+import type { Metadata } from 'next';
+import './globals.css';
+
+export const metadata: Metadata = {
+  title: 'SiteGate · ตรวจอุปกรณ์ความปลอดภัยหน้าประตูไซต์',
+  description: 'ระบบตรวจหมวก หน้ากาก และเสื้อสะท้อนแสง (SiteGate)',
+  icons: { icon: '/logo.svg' },
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="th">
+      <body className="min-h-screen bg-slate-950 text-slate-100 antialiased">
+        {children}
+      </body>
+    </html>
+  );
+}

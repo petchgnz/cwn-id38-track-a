@@ -1,0 +1,9 @@
+# runtime output of the dashboard tools — never commit (vast.png may show account pages; frames go to evidence-live via scp)
+.cache/
+.frames/
+.out/
+node_modules/
+# Playwright storage state must live OUTSIDE the repository; guard against accidents anyway
+*storage*state*.json
+*storageState*.json
+vast*.json

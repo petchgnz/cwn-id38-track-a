@@ -1,0 +1,736 @@
+{
+ "run_id": "sitegate-20261221-145027",
+ "mode": "run",
+ "created": "2026-12-21T14:50:27+07:00",
+ "nodes": {
+  "B01": {
+   "status": "done",
+   "planned": "ayolo1",
+   "owner": 4920,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T14:50:28+07:00",
+   "account": "ayolo1",
+   "error": null,
+   "route": null,
+   "started": "2026-12-21T14:50:28+07:00",
+   "calls": [
+    {
+     "label": "B01",
+     "account": "ayolo1",
+     "model": "Gemini Neon (Medium)",
+     "effort": "default",
+     "duration_s": 178.63,
+     "in": 533843,
+     "out": 12040,
+     "ok": true
+    }
+   ],
+   "ended": "2026-12-21T14:53:27+07:00",
+   "duration_s": 178.64,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B01.md"
+  },
+  "B03": {
+   "status": "done",
+   "planned": "ayolo4",
+   "owner": 4920,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T14:53:27+07:00",
+   "account": "ayolo4",
+   "error": null,
+   "route": null,
+   "started": "2026-12-21T14:53:27+07:00",
+   "calls": [
+    {
+     "label": "B03",
+     "account": "ayolo4",
+     "model": "Gemini Neon (Medium)",
+     "effort": "default",
+     "duration_s": 111.74,
+     "in": 396377,
+     "out": 12507,
+     "ok": true
+    }
+   ],
+   "ended": "2026-12-21T14:55:19+07:00",
+   "duration_s": 111.75,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B03.md"
+  },
+  "B09": {
+   "status": "done",
+   "planned": "yolo1",
+   "owner": 4920,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T14:53:27+07:00",
+   "account": "yolo1",
+   "error": null,
+   "route": null,
+   "started": "2026-12-21T14:53:27+07:00",
+   "calls": [
+    {
+     "label": "B09",
+     "account": "yolo1",
+     "model": "claude-opus-5-5",
+     "effort": "high",
+     "duration_s": 1313.05,
+     "in": 3284413,
+     "out": 48809,
+     "ok": true
+    }
+   ],
+   "ended": "2026-12-21T15:15:20+07:00",
+   "duration_s": 1313.08,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B09.md"
+  },
+  "B04": {
+   "status": "done",
+   "planned": "yolo2",
+   "owner": 28564,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T19:39:54+07:00",
+   "account": "yolo2,ayolo5",
+   "error": null,
+   "route": "งานทั่วไป → Claude ก่อน",
+   "started": "2026-12-21T19:39:54+07:00",
+   "calls": [
+    {
+     "label": "B04#w1",
+     "account": "yolo2",
+     "model": "claude-opus-5-5",
+     "effort": "high",
+     "duration_s": 35.57,
+     "in": 358945,
+     "out": 3073,
+     "ok": true
+    },
+    {
+     "label": "B04#r1",
+     "account": "ayolo5",
+     "model": "Gemini Neon (High)",
+     "effort": "default",
+     "duration_s": 76.36,
+     "in": 360808,
+     "out": 6854,
+     "ok": true
+    }
+   ],
+   "ended": "2026-12-21T19:41:46+07:00",
+   "duration_s": 111.94,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B04.md",
+   "rounds": 1,
+   "approved": true
+  },
+  "B05": {
+   "status": "done",
+   "planned": "ayolo1",
+   "owner": 4920,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T14:53:27+07:00",
+   "account": "ayolo1",
+   "error": null,
+   "route": null,
+   "started": "2026-12-21T14:53:27+07:00",
+   "calls": [
+    {
+     "label": "B05",
+     "account": "ayolo1",
+     "model": "Gemini Neon (Medium)",
+     "effort": "default",
+     "duration_s": 127.37,
+     "in": 402652,
+     "out": 11634,
+     "ok": true
+    }
+   ],
+   "ended": "2026-12-21T14:55:34+07:00",
+   "duration_s": 127.39,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B05.md"
+  },
+  "B12": {
+   "status": "done",
+   "planned": "yolo1",
+   "owner": 4920,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T14:53:27+07:00",
+   "account": "yolo1,ayolo4",
+   "error": null,
+   "route": "งานทั่วไป → Claude ก่อน",
+   "started": "2026-12-21T14:53:27+07:00",
+   "calls": [
+    {
+     "label": "B12#w1",
+     "account": "yolo1",
+     "model": "claude-opus-5-5",
+     "effort": "high",
+     "duration_s": 891.14,
+     "in": 2901669,
+     "out": 51718,
+     "ok": true
+    },
+    {
+     "label": "B12#r1",
+     "account": "ayolo4",
+     "model": "Gemini Neon (High)",
+     "effort": "default",
+     "duration_s": 176.22,
+     "in": 1310783,
+     "out": 15449,
+     "ok": true
+    }
+   ],
+   "rounds": 1,
+   "approved": true,
+   "ended": "2026-12-21T15:11:14+07:00",
+   "duration_s": 1067.4,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B12.md"
+  },
+  "B07": {
+   "status": "done",
+   "planned": "yolo2",
+   "error": null,
+   "calls": [
+    {
+     "label": "B07",
+     "account": "yolo2",
+     "model": "claude-opus-5-5",
+     "effort": "high",
+     "duration_s": 296.93,
+     "in": 2780177,
+     "out": 30795,
+     "ok": true
+    }
+   ],
+   "started": "2026-12-21T19:41:46+07:00",
+   "ended": "2026-12-21T19:46:43+07:00",
+   "owner": 28564,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T19:41:46+07:00",
+   "account": "yolo2",
+   "route": null,
+   "duration_s": 296.94,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B07.md"
+  },
+  "B06": {
+   "status": "done",
+   "planned": "yolo2",
+   "error": null,
+   "calls": [
+    {
+     "label": "B06#w1",
+     "account": "yolo2",
+     "model": "claude-opus-5-5",
+     "effort": "high",
+     "duration_s": 320.49,
+     "in": 1852502,
+     "out": 29267,
+     "ok": true
+    },
+    {
+     "label": "B06#r1",
+     "account": "ayolo5",
+     "model": "Gemini Neon (High)",
+     "effort": "default",
+     "duration_s": 123.61,
+     "in": 495620,
+     "out": 12363,
+     "ok": true
+    }
+   ],
+   "started": "2026-12-21T19:41:46+07:00",
+   "ended": "2026-12-21T19:49:10+07:00",
+   "owner": 28564,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T19:41:46+07:00",
+   "account": "yolo2,ayolo5",
+   "route": "งานทั่วไป → Claude ก่อน",
+   "rounds": 1,
+   "approved": true,
+   "duration_s": 444.12,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B06.md"
+  },
+  "B10": {
+   "status": "done",
+   "planned": "ayolo4",
+   "owner": 4920,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T15:15:20+07:00",
+   "account": "ayolo4,yolo2",
+   "error": null,
+   "route": "งานทั่วไป → Claude ก่อน",
+   "started": "2026-12-21T15:15:20+07:00",
+   "calls": [
+    {
+     "label": "B10#w1",
+     "account": "ayolo4",
+     "model": "Gemini Neon (High)",
+     "effort": "default",
+     "duration_s": 571.12,
+     "in": 3213420,
+     "out": 50759,
+     "ok": true
+    },
+    {
+     "label": "B10#r1",
+     "account": "yolo2",
+     "model": "claude-opus-5-5",
+     "effort": "high",
+     "duration_s": 249.17,
+     "in": 1120574,
+     "out": 7097,
+     "ok": true
+    }
+   ],
+   "rounds": 1,
+   "approved": true,
+   "ended": "2026-12-21T15:29:01+07:00",
+   "duration_s": 820.31,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B10.md"
+  },
+  "B08": {
+   "status": "done",
+   "planned": "yolo2",
+   "error": null,
+   "calls": [
+    {
+     "label": "B08",
+     "account": "yolo2",
+     "model": "claude-opus-5-5",
+     "effort": "high",
+     "duration_s": 211.57,
+     "in": 916829,
+     "out": 24730,
+     "ok": true
+    }
+   ],
+   "started": "2026-12-21T19:46:43+07:00",
+   "ended": "2026-12-21T19:50:15+07:00",
+   "owner": 28564,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T19:46:43+07:00",
+   "account": "yolo2",
+   "route": null,
+   "duration_s": 211.57,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B08.md"
+  },
+  "B11": {
+   "status": "done",
+   "planned": "yolo2",
+   "owner": 28564,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T19:39:54+07:00",
+   "account": "yolo2",
+   "error": null,
+   "route": null,
+   "started": "2026-12-21T19:39:54+07:00",
+   "calls": [
+    {
+     "label": "B11",
+     "account": "yolo2",
+     "model": "claude-opus-5-5",
+     "effort": "high",
+     "duration_s": 197.13,
+     "in": 1298937,
+     "out": 14951,
+     "ok": true
+    }
+   ],
+   "ended": "2026-12-21T19:43:11+07:00",
+   "duration_s": 197.14,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B11.md"
+  },
+  "B13": {
+   "status": "done",
+   "planned": "yolo2",
+   "error": null,
+   "calls": [
+    {
+     "label": "B13",
+     "account": "yolo2",
+     "model": "claude-opus-5-5",
+     "effort": "high",
+     "duration_s": 1820.68,
+     "in": 9730764,
+     "out": 68497,
+     "ok": true
+    }
+   ],
+   "started": "2026-12-21T19:50:15+07:00",
+   "ended": "2026-12-21T20:20:36+07:00",
+   "owner": 28564,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T19:50:15+07:00",
+   "account": "yolo2",
+   "route": null,
+   "duration_s": 1820.68,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B13.md"
+  },
+  "B02": {
+   "status": "done",
+   "owner": 4920,
+   "waiting_approval": false,
+   "queued_at": "2026-12-21T14:50:28+07:00",
+   "account": "yolo1,yolo2,ayolo1",
+   "error": null,
+   "route": "งานทั่วไป → Claude ก่อน",
+   "started": "2026-12-21T14:50:28+07:00",
+   "calls": [
+    {
+     "label": "B02#A",
+     "account": "yolo1",
+     "model": "claude-haiku-5-5",
+     "effort": "low",
+     "duration_s": 7.75,
+     "in": 27494,
+     "out": 1354,
+     "ok": true
+    },
+    {
+     "label": "B02#B",
+     "account": "yolo2",
+     "model": "claude-haiku-5-5",
+     "effort": "low",
+     "duration_s": 9.39,
+     "in": 27494,
+     "out": 1604,
+     "ok": true
+    },
+    {
+     "label": "B02#judge",
+     "account": "ayolo1",
+     "model": "Gemini Neon (Low)",
+     "effort": "default",
+     "duration_s": 9.78,
+     "in": 16121,
+     "out": 614,
+     "ok": true
+    }
+   ],
+   "judge": {
+    "winner": "A",
+    "reason": "ทั้งคู่ผ่านเกณฑ์ทั้งหมด แต่ A สื่อภาพประตูไซต์ได้ชัดเจนกว่าเพราะมีซี่ลูกกรงประตูและฐานสีเหลือง พร้อมมี role และ aria-label ครบถ้วน",
+    "scores": {
+     "A": 9,
+     "B": 8
+    },
+    "contestants": {
+     "A": "yolo1",
+     "B": "yolo2"
+    },
+    "judge": "ayolo1"
+   },
+   "ended": "2026-12-21T14:50:47+07:00",
+   "duration_s": 19.19,
+   "out": "/workspace/.agent-team/sitegate-20261221-145027/out/B02.md"
+  }
+ },
+ "graph": {
+  "name": null,
+  "nodes": [
+   {
+    "type": "task",
+    "account": "ayolo",
+    "difficulty": 2,
+    "depends_on": [],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B01",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B01 (1 ใน 13 บล็อก): โครงโปรเจกต์ docker-compose, .env.example และ Next.js scaffold\nรายละเอียดงาน: อ่าน ref/docs/DESIGN.md หัวข้อข้อกำหนดของเว็บเพื่อการตรวจ และดูโครงจาก ref/code_reference/sitesafe_app/ และ ref/example_web/ · สร้างโครง Next.js 15 + TypeScript (App Router) ใน web/ ที่ build ได้ใน Docker (node:20-alpine, output standalone) · ใส่ .gitignore กัน .env node_modules .next · ห้ามใส่ค่าลับจริง · ตอบสั้นว่าสร้างไฟล์อะไร\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/docker-compose.yml (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): docker-compose.yml มี 5 service ชื่อ web db nginx mock-ai-0 mock-ai-1 (web 127.0.0.1:3430, mount ./logs สำหรับ nginx_access.log) · .env.example มี AI_MODE=mock ENABLE_TEST_API=1 TEST_KEY=hw-test-key BUG_MODE=0 MOCK_DELAY_MS=200 STUDENT_TAG=hw-38a-6aagwb AI_BASE_URL AI_API_KEY · web/ มี package.json Dockerfile next.config tsconfig\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ docker-compose.yml\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่"
+   },
+   {
+    "type": "best_of",
+    "account": "any",
+    "difficulty": 1,
+    "depends_on": [],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B02",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B02 (1 ใน 13 บล็อก): โลโก้ SiteGate (SVG)\nรายละเอียดงาน: ตอบเป็นโค้ด SVG ล้วนเพียงก้อนเดียว\nผลของบล็อกนี้คือเนื้อหาของไฟล์ /workspace/plans/sitegate/app/web/public/logo.svg — ตอบเป็นเนื้อหาไฟล์ฉบับเต็มในคำตอบ ไม่ต้องเขียนไฟล์เอง (ระบบบันทึกคำตอบที่ชนะลงไฟล์นี้ให้)\nเกณฑ์เสร็จ (ต้องตรวจได้): SVG เดียว viewBox 0 0 64 64 รูปหมวกนิรภัยกับประตูไซต์ โทนเหลือง-เทาเข้ม ไม่มีข้อความยาว ขนาดไฟล์ < 4 KB และเป็น SVG ที่ถูกต้อง\nห้ามแก้หรือลบไฟล์ใด ๆ ใน app/\nตอบเนื้อหาไฟล์ฉบับเต็มเท่านั้น",
+    "accounts": [
+     "yolo",
+     "yolo"
+    ],
+    "judge": "ayolo",
+    "criteria": "SVG เดียว viewBox 0 0 64 64 รูปหมวกนิรภัยกับประตูไซต์ โทนเหลือง-เทาเข้ม ไม่มีข้อความยาว ขนาดไฟล์ < 4 KB และเป็น SVG ที่ถูกต้อง",
+    "judge_difficulty": 1
+   },
+   {
+    "type": "task",
+    "account": "ayolo",
+    "difficulty": 2,
+    "depends_on": [
+     "B01"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B03",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B03 (1 ใน 13 บล็อก): PostgreSQL schema, migration และ seed บัญชีทดสอบ\nรายละเอียดงาน: ทำตาม ER diagram ใน ref/docs/DESIGN.md · ดูตัวอย่าง ref/code_reference/sitesafe_app/web/db/ · มี index สำหรับ Outbox (status, urgent, created_at)\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/web/db/schema.sql (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): web/db/schema.sql + web/lib/db.ts + web/db/migrate.ts รันตอน start แบบ idempotent: ตาราง users units batches items (status original_status seq attempts urgent submit_date Asia/Bangkok upstream request_id answer raw) overrides dispatcher_state upstream_stats และ seed staff1/staff2/reviewer1/admin1 รหัส Hw-test-pass (bcrypt)\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ docker-compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/db/schema.sql\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่"
+   },
+   {
+    "type": "task",
+    "account": "yolo",
+    "difficulty": 3,
+    "depends_on": [
+     "B01"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B09",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B09 (1 ใน 13 บล็อก): ชุดเทรน YOLO11s: ดาวน์โหลด, split.json, DATA-CARD, train พร้อมล็อกทุก step, baseline epoch 3, เลือก conf_threshold, val_predictions\nรายละเอียดงาน: อ่าน ref/README.md (ค่าที่ได้จาก nonce, schema ของไฟล์ผล, ข้อควรระวัง Ultralytics) ref/PROBLEM.md และดู ref/code_reference/lab1/ · ทุกสคริปต์อ่าน NONCE STUDENT_TAG SEED จาก env · ทุกบรรทัดมีช่อง tag · คลาสยึดตามชื่อใน data.yaml\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/ai/train/train.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): ai/train/ มี download.py (Roboflow construction-site-safety v28 YOLO ด้วย ROBOFLOW_API_KEY ใช้ train 2605 + valid 114 ห้ามแตะ test) make_split.py (split.json {train,val:[{id,sha256}]} + DATA-CARD.md นับภาพ/กรอบต่อคลาส + คัดลอก data.yaml) train.py (yolo11s.pt, seed=SEED, epochs ตั้งได้ >=10, imgsz 640, ห้ามใช้ time=, callback เขียน ~/hw/results/train/train-log.csv ทุก batch tag,ts_utc,step,epoch,train_loss,lr,gpu_mem_mb และ val-log.csv ทุก epoch tag,ts_utc,epoch,step,val_loss,val_metric(mAP50) ขณะรัน, คัดลอก weights epoch 3 เป็น baseline.pt, จบแล้วคัดลอก best.pt baseline.pt ไป ~/hw/results/train/weights/, เขียน train-config.json model-card.json curves.png) val_eval.py (เลือก conf_threshold ค่าเดียวบน validation ให้ f1_no_hardhat สูงสุด, เขียน val_predictions.jsonl ตาม schema พร้อม truth ของทั้ง baseline และ trained และ val_summary.json ตามสูตรโจทย์ ปัดตามโจทย์) · ทดสอบ train.py --smoke (2 epoch ภาพ 16 ภาพ CPU) ผ่าน\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ docker-compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ ai/train/train.py\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่"
+   },
+   {
+    "type": "review",
+    "account": "any",
+    "difficulty": 3,
+    "depends_on": [
+     "B01"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B04",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B04 (1 ใน 13 บล็อก): กติกา R1-R4, G1-G12, BUG_MODE=1, RBAC และ unit test\nรายละเอียดงาน: อ่าน ref/docs/REQUIREMENTS.md ref/docs/TEST-DATA.md ref/docs/BUGS-SECRET.md · ห้ามมีคอมเมนต์หรือชื่อตัวแปรที่บอกใบ้บั๊กในโค้ด (เช่น ไม่เขียนคำว่า bug ข้างเงื่อนไข) · ใช้เลขจำนวนเต็มเทียบค่าขอบร้อยละ\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/web/lib/rules.ts (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): web/lib/rules.ts เป็นที่เดียวของกติกา: evaluateStatus(answer) ตาม R1-R4 + G7, ตรวจ G1 G2 G3, G6 Retry-After = max(60, ceil((P+n-200)/8)*60), G8 นับ code point หลัง trim >= 10, G9 ปัดครึ่งขึ้นทศนิยม 1 ด้วยเลขจำนวนเต็ม, G10 < 90.0, BUG_MODE=1 ฝังบั๊ก 3 ข้อตาม ref/docs/BUGS-SECRET.md เท่านั้น · web/lib/auth.ts web/lib/access.ts web/lib/report.ts · web/tests/rules.test.ts (vitest) ครอบทุกค่าขอบใน ref/docs/TEST-DATA.md และผ่านทั้งหมด\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ docker-compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/lib/rules.ts\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "worker": "yolo",
+    "reviewer": "ayolo",
+    "criteria": "web/lib/rules.ts เป็นที่เดียวของกติกา: evaluateStatus(answer) ตาม R1-R4 + G7, ตรวจ G1 G2 G3, G6 Retry-After = max(60, ceil((P+n-200)/8)*60), G8 นับ code point หลัง trim >= 10, G9 ปัดครึ่งขึ้นทศนิยม 1 ด้วยเลขจำนวนเต็ม, G10 < 90.0, BUG_MODE=1 ฝังบั๊ก 3 ข้อตาม ref/docs/BUGS-SECRET.md เท่านั้น · web/lib/auth.ts web/lib/access.ts web/lib/report.ts · web/tests/rules.test.ts (vitest) ครอบทุกค่าขอบใน ref/docs/TEST-DATA.md และผ่านทั้งหมด · ไฟล์ /workspace/plans/sitegate/app/web/lib/rules.ts มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+    "max_rounds": 2,
+    "review_difficulty": 3
+   },
+   {
+    "type": "task",
+    "account": "ayolo",
+    "difficulty": 2,
+    "depends_on": [
+     "B01"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B05",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B05 (1 ใน 13 บล็อก): mock-ai-0/1 และ NGINX โหมดจำลอง\nรายละเอียดงาน: อ่าน ref/docs/DESIGN.md (API contract + mock) และ ref/README.md หัวข้อรูปแบบล็อก NGINX · mock ต้องคืน raw.boxes ที่สอดคล้องกับ answer (สร้างกรอบปลอมตามจำนวน) · upstream ใน NGINX โหมดจำลองตั้งชื่อ mock-ai-0:8000 และ mock-ai-1:8000\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/nginx/nginx.conf (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): nginx/nginx.conf: upstream least_conn mock-ai-0 mock-ai-1 + proxy_next_upstream error timeout non_idempotent + max_fails=1 fail_timeout=10s + ตรวจ Bearer + log_format hw (ช่องท้าย hw-38a-6aagwb) เขียน /var/log/nginx/nginx_access.log + add_header X-Request-Id/X-Upstream + client_max_body_size 32m · mock-ai/server.py (หรือ .js) + Dockerfile ตอบ GET /health และ POST /v1/detect ตาม API contract ใน DESIGN.md จากชื่อไฟล์ p<P>_nh<NH>_nm<NM>_nv<NV> ค่าตั้งต้น p3_nh0_nm0_nv0, poison=500 เสมอ, fail2=500 ใน X-Attempt 1-2, หน่วง MOCK_DELAY_MS\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ docker-compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ nginx/nginx.conf\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่"
+   },
+   {
+    "type": "review",
+    "account": "any",
+    "difficulty": 3,
+    "depends_on": [
+     "B01"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B12",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B12 (1 ใน 13 บล็อก): Live Training Dashboard และเครื่องมือหลักฐาน (Vast screenshot, timelapse, backcheck, GIF)\nรายละเอียดงาน: อ่าน ref/README.md หัวข้อระบบหลักฐาน ขั้นที่ 4 6 7 และเพดานขนาดไฟล์ · ค่า SSH host/port/key, NONCE, VAST_STATE อ่านจาก env · ห้าม commit storage state\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/dashboard/server.mjs (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): dashboard/server.mjs หน้า 1280x720 4 ช่อง (1 ภาพล่าสุด vast.png, 2 nvidia-smi GPU 0/1 ผ่าน ssh ทุก <=5 s, 3 กราฟ train/val loss + val_metric จาก train-log.csv val-log.csv ที่ดึงผ่าน ssh, 4 eval progress นับบรรทัด/error/ต่อ upstream ของ baseline_predictions predictions) มุมจอ นาฬิกา UTC วินาที nonce sha สั้นของ ~/evidence phase · dashboard/vast_shot.mjs (Playwright storageState จาก VAST_STATE นอก repo ฉีด CSS เบลออีเมล ยอดเงิน API key ทุกภาพ) · dashboard/timelapse.mjs (ทุก 20 s JPEG q70 1280px ≤150KB ชื่อ <phase>_0001.jpg แล้ว scp ไป ~/evidence/evidence/live/timelapse/frames/ ทันที) · dashboard/backcheck.mjs (วิดีโอ ≤60 s Billing → Instances ว่าง มีนาฬิกา UTC + nonce เบลอข้อมูลส่วนตัว แปลงเป็น mp4 h264 1280x720 ≤10MB) · dashboard/gif.sh (webm→gif 10fps กว้าง 960 ≤20s ≤3MB) · README.md วิธีใช้\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/docker-compose.yml (ผลของ B01: โครงโปรเจกต์ docker-compose, .env.example และ Next.js scaffold)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ dashboard/server.mjs\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "worker": "yolo",
+    "reviewer": "ayolo",
+    "criteria": "dashboard/server.mjs หน้า 1280x720 4 ช่อง (1 ภาพล่าสุด vast.png, 2 nvidia-smi GPU 0/1 ผ่าน ssh ทุก <=5 s, 3 กราฟ train/val loss + val_metric จาก train-log.csv val-log.csv ที่ดึงผ่าน ssh, 4 eval progress นับบรรทัด/error/ต่อ upstream ของ baseline_predictions predictions) มุมจอ นาฬิกา UTC วินาที nonce sha สั้นของ ~/evidence phase · dashboard/vast_shot.mjs (Playwright storageState จาก VAST_STATE นอก repo ฉีด CSS เบลออีเมล ยอดเงิน API key ทุกภาพ) · dashboard/timelapse.mjs (ทุก 20 s JPEG q70 1280px ≤150KB ชื่อ <phase>_0001.jpg แล้ว scp ไป ~/evidence/evidence/live/timelapse/frames/ ทันที) · dashboard/backcheck.mjs (วิดีโอ ≤60 s Billing → Instances ว่าง มีนาฬิกา UTC + nonce เบลอข้อมูลส่วนตัว แปลงเป็น mp4 h264 1280x720 ≤10MB) · dashboard/gif.sh (webm→gif 10fps กว้าง 960 ≤20s ≤3MB) · README.md วิธีใช้ · ไฟล์ /workspace/plans/sitegate/app/dashboard/server.mjs มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+    "max_rounds": 2,
+    "review_difficulty": 3
+   },
+   {
+    "type": "task",
+    "account": "yolo",
+    "difficulty": 3,
+    "depends_on": [
+     "B03",
+     "B04"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B07",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B07 (1 ใน 13 บล็อก): Next.js API routes (auth, submit, results, override, report, CSV, telemetry, health, test API)\nรายละเอียดงาน: อ่าน ref/docs/DESIGN.md และ ref/docs/REQUIREMENTS.md · reset ต้องล้างรายการ ผล รายงาน คงบัญชี ตั้ง seq กลับ 0 และเปิด dispatcher\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/web/app/api/submit/route.ts (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): API ครบตาม DESIGN.md: /api/health {status:ok}, login/logout (cookie session), POST /api/submit (G1 G2 G3 G6 ปฏิเสธทั้งชุดไม่บันทึกอะไร, 429 + Retry-After), GET results ตามสิทธิ์ G12, POST override (G8), report + CSV คอลัมน์ date,unit,total,ok,warn,alert,invalid,error,ok_rate, telemetry (เฉพาะ admin1), POST /api/test/reset และ /api/test/dispatcher ต้องมี X-Test-Key และ ENABLE_TEST_API=1, ผู้ไม่มีสิทธิ์ได้ 403\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/web/db/schema.sql (ผลของ B03: PostgreSQL schema, migration และ seed บัญชีทดสอบ)\n- /workspace/plans/sitegate/app/web/lib/rules.ts (ผลของ B04: กติกา R1-R4, G1-G12, BUG_MODE=1, RBAC และ unit test)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/app/api/submit/route.ts\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่"
+   },
+   {
+    "type": "review",
+    "account": "any",
+    "difficulty": 3,
+    "depends_on": [
+     "B03",
+     "B04",
+     "B05"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B06",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B06 (1 ใน 13 บล็อก): Outbox Dispatcher (G4 4:1, G5 ลองซ้ำ 3 ครั้ง, telemetry)\nรายละเอียดงาน: อ่าน ref/docs/DESIGN.md หัวข้อ Outbox/Dispatcher · ดู ref/code_reference/sitesafe_app/web/dispatcher/\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/web/dispatcher/index.ts (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): web/dispatcher/index.ts รันเป็น loop ใน container web: หยิบด้วย FOR UPDATE SKIP LOCKED ตาม G4 (ด่วนก่อน ด่วนติดกันไม่เกิน 4 เมื่อมีปกติรอ), ตั้ง data-seq ครั้งแรกเท่านั้น, ส่ง POST /v1/detect ผ่าน AI_BASE_URL พร้อม Bearer + X-Attempt, timeout 60 s, ลองซ้ำรวมไม่เกิน 3 ครั้งแล้ว ERROR, บันทึก X-Request-Id X-Upstream answer raw แล้วคิดสถานะด้วย rules.ts, อัปเดต upstream_stats (count, last_ok, last_fail) ต่อ upstream โดยแยกค่า X-Upstream ที่มีจุลภาค, หยุด/เปิดได้ด้วย dispatcher_state, งานพร้อมกันได้หลายรายการ (concurrency 8) แต่ลำดับการหยิบยังถูก G4 และชุด 30 รายการเสร็จใน 60 s\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/web/db/schema.sql (ผลของ B03: PostgreSQL schema, migration และ seed บัญชีทดสอบ)\n- /workspace/plans/sitegate/app/web/lib/rules.ts (ผลของ B04: กติกา R1-R4, G1-G12, BUG_MODE=1, RBAC และ unit test)\n- /workspace/plans/sitegate/app/nginx/nginx.conf (ผลของ B05: mock-ai-0/1 และ NGINX โหมดจำลอง)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/dispatcher/index.ts\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "worker": "yolo",
+    "reviewer": "ayolo",
+    "criteria": "web/dispatcher/index.ts รันเป็น loop ใน container web: หยิบด้วย FOR UPDATE SKIP LOCKED ตาม G4 (ด่วนก่อน ด่วนติดกันไม่เกิน 4 เมื่อมีปกติรอ), ตั้ง data-seq ครั้งแรกเท่านั้น, ส่ง POST /v1/detect ผ่าน AI_BASE_URL พร้อม Bearer + X-Attempt, timeout 60 s, ลองซ้ำรวมไม่เกิน 3 ครั้งแล้ว ERROR, บันทึก X-Request-Id X-Upstream answer raw แล้วคิดสถานะด้วย rules.ts, อัปเดต upstream_stats (count, last_ok, last_fail) ต่อ upstream โดยแยกค่า X-Upstream ที่มีจุลภาค, หยุด/เปิดได้ด้วย dispatcher_state, งานพร้อมกันได้หลายรายการ (concurrency 8) แต่ลำดับการหยิบยังถูก G4 และชุด 30 รายการเสร็จใน 60 s · ไฟล์ /workspace/plans/sitegate/app/web/dispatcher/index.ts มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+    "max_rounds": 2,
+    "review_difficulty": 3
+   },
+   {
+    "type": "review",
+    "account": "any",
+    "difficulty": 3,
+    "depends_on": [
+     "B09"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B10",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B10 (1 ใน 13 บล็อก): GPU serving: FastAPI micro-batching, cluster.sh c1/c2/c3, nginx GPU และ run_eval.py\nรายละเอียดงาน: อ่าน ref/README.md (2 แทร็ก, การวัดคุณภาพบนชุดลับ, schema predictions.jsonl, รูปแบบล็อก NGINX) และดู ref/code_reference/sitesafe_lb/ ref/code_reference/lab6/ · ไม่มีเครื่อง GPU ตอนนี้ ให้ทดสอบด้วย CPU และ yolo11n สั้น ๆ ได้\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/ai/serve/serve.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): ai/serve/serve.py (FastAPI POST /v1/detect + /health ตาม contract, โหลดทั้ง best.pt และ baseline.pt เลือกตามช่อง model, micro-batch MAX_BATCH รอ 5 ms, raw.boxes ทุกกรอบ conf>=0.10 + conf_threshold + imgsz, answer นับ P NH NM NV ที่ conf>=threshold) · ai/serve/cluster.sh {c1|c2|c3|stop|stop-gpu1} เปิด process ด้วย CUDA_VISIBLE_DEVICES 0 ที่ 8101-8104 และ 1 ที่ 8201-8204 · ai/serve/nginx.conf nginx_c1.conf nginx_c2.conf (log ไป /root/hw/results/serving/, key จากไฟล์ include ที่ไม่ commit) · ai/eval/run_eval.py ยิงชุดลับตาม ORDER ผ่าน 127.0.0.1:8080 พร้อมกัน 4 คำขอ model baseline หรือ trained เขียน predictions.jsonl ตาม schema โดยอ่าน X-Request-Id X-Upstream จาก header ห้ามสร้างเอง error บันทึก answer null\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/ai/train/train.py (ผลของ B09: ชุดเทรน YOLO11s: ดาวน์โหลด, split.json, DATA-CARD, train พร้อมล็อกทุก step, baseline epoch 3, เลือก conf_threshold, val_predictions)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ ai/serve/serve.py\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "worker": "ayolo",
+    "reviewer": "yolo",
+    "criteria": "ai/serve/serve.py (FastAPI POST /v1/detect + /health ตาม contract, โหลดทั้ง best.pt และ baseline.pt เลือกตามช่อง model, micro-batch MAX_BATCH รอ 5 ms, raw.boxes ทุกกรอบ conf>=0.10 + conf_threshold + imgsz, answer นับ P NH NM NV ที่ conf>=threshold) · ai/serve/cluster.sh {c1|c2|c3|stop|stop-gpu1} เปิด process ด้วย CUDA_VISIBLE_DEVICES 0 ที่ 8101-8104 และ 1 ที่ 8201-8204 · ai/serve/nginx.conf nginx_c1.conf nginx_c2.conf (log ไป /root/hw/results/serving/, key จากไฟล์ include ที่ไม่ commit) · ai/eval/run_eval.py ยิงชุดลับตาม ORDER ผ่าน 127.0.0.1:8080 พร้อมกัน 4 คำขอ model baseline หรือ trained เขียน predictions.jsonl ตาม schema โดยอ่าน X-Request-Id X-Upstream จาก header ห้ามสร้างเอง error บันทึก answer null · ไฟล์ /workspace/plans/sitegate/app/ai/serve/serve.py มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+    "max_rounds": 2,
+    "review_difficulty": 3
+   },
+   {
+    "type": "task",
+    "account": "yolo",
+    "difficulty": 3,
+    "depends_on": [
+     "B02",
+     "B07"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B08",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B08 (1 ใน 13 บล็อก): หน้าเว็บทุกเส้นทางพร้อม data-testid และ build-stamp\nรายละเอียดงาน: ใช้ logo.svg จาก web/public/ (ถ้ายังไม่มีให้ใช้ไฟล์ที่ B02 ตอบไว้ใน {{file:B02}}) · UI เรียบ อ่านง่าย ภาษาไทย\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/web/app/results/page.tsx (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): หน้า /login /submit /results (+กล่อง override) /report /telemetry มี data-testid และ data-* ครบตามตารางใน DESIGN.md, /results ไม่แบ่งหน้า (>=300 แถว) ใหม่อยู่บนและรีเฟรชเองทุก 2 s, /report เปิดเป็นวันนี้ Asia/Bangkok มี data-alert red/none, build-stamp ท้ายทุกหน้าแสดง STUDENT_TAG AI_MODE commit สั้น (GIT_COMMIT env) เวลา UTC และ VAST_INSTANCE_ID เมื่อโหมด gpu, ผู้ไม่มีสิทธิ์ถูกพาไป /login\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- {{file:B02}} (ผลของ B02: โลโก้ SiteGate (SVG))\n- /workspace/plans/sitegate/app/web/app/api/submit/route.ts (ผลของ B07: Next.js API routes (auth, submit, results, override, report, CSV, telemetry, health, test API))\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ web/app/results/page.tsx\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่"
+   },
+   {
+    "type": "task",
+    "account": "yolo",
+    "difficulty": 3,
+    "depends_on": [
+     "B10"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B11",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B11 (1 ใน 13 บล็อก): loadgen, failover, summarize (คำนวณ summary.json ตามนิยาม hw_checker)\nรายละเอียดงาน: อ่าน ref/README.md หัวข้อการวัด Serving ทั้งหมดและ schema ของ loadgen_raw/summary/failover_timeline · ดู ref/code_reference/sitesafe_lb/loadgen.py และ ref/code_reference/lab7/\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/ai/loadgen/loadgen.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): ai/loadgen/loadgen.py closed-loop think 0 ขั้น N 1,2,4,8,16,32,48,64,96,128,192,256 warm-up 10 s + วัด 60 s หยุดเมื่อไม่ผ่าน SLO (p95<=500ms, error<1%) 2 ขั้นติดกัน ผู้ใช้ u ครั้ง j ใช้ ORDER[(u+j)%len] เขียน loadgen_raw.jsonl ครบทุกช่อง (tag request_id x_upstream status error config n run user item_id level_start t_start t_first t_end) · failover.py N_f=max(1,floor(cap_c3*0.5)) 90 s หยุดกลุ่ม GPU 1 ที่วินาที 30 ด้วย cluster.sh stop-gpu1 เขียน failover_timeline.json · summarize.py คำนวณ summary.json (nearest-rank, นับตาม t_start ในช่วง [start+10,start+70), รอบแรก, failover 3 ช่วง) · tests/test_summarize.py ผ่าน\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/ai/serve/serve.py (ผลของ B10: GPU serving: FastAPI micro-batching, cluster.sh c1/c2/c3, nginx GPU และ run_eval.py)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ ai/loadgen/loadgen.py\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่"
+   },
+   {
+    "type": "task",
+    "account": "yolo",
+    "difficulty": 3,
+    "depends_on": [
+     "B06",
+     "B08",
+     "B11",
+     "B12"
+    ],
+    "expect": null,
+    "cwd": "/workspace/plans/sitegate/app",
+    "approve": false,
+    "timeout": 3000,
+    "task": null,
+    "id": "B13",
+    "prompt": "เป้าหมายรวมของโปรเจกต์: สร้างระบบ SiteGate (โจทย์ 7 แทร็ก A · ป้ายเครื่อง hw-38a-6aagwb · NONCE 6aagwb3d9ukn · SEED 2880341677) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher พอร์ต 3430 โหมดจำลอง (NGINX least_conn + mock-ai-0/1) และโหมด GPU, ชุด AI เทรน YOLO11s 10 คลาส (baseline = epoch 3), GPU Serving FastAPI Micro-batching 8101-8104/8201-8204 หลัง NGINX 8080 (c1/c2/c3), สคริปต์วัดชุดลับ loadgen failover summarize และ Live Training Dashboard + เครื่องมือหลักฐาน (timelapse, ภาพ Vast.ai, วิดีโอ backcheck, GIF) · สเปกทั้งหมดอยู่ใน /workspace/plans/sitegate/ref/ (README.md = โจทย์กลาง, PROBLEM.md = โจทย์ข้อ 7, docs/ = REQUIREMENTS/DESIGN/TEST-DATA/BUGS-SECRET ของงานนี้) ต้องทำตาม docs/DESIGN.md ตรงตัว\nคุณรับผิดชอบบล็อก B13 (1 ใน 13 บล็อก): รวมระบบ เปิดโหมดจำลองด้วย 3 คำสั่ง และ smoke test V1-V17\nรายละเอียดงาน: ถ้าเจอ docker ใน container ให้รันจริง · แก้ปัญหาจน smoke ผ่านทั้งหมด\nไฟล์ผลที่ต้องเขียน: /workspace/plans/sitegate/app/TEST.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/sitegate/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): cp .env.example .env && docker compose up -d --build แล้ว /api/health ตอบ 200 ภายใน 600 s · ทดสอบด้วย curl/สคริปต์: ล็อกอิน 4 บัญชี ค่าขอบ R1-R4 ทุกจุดตาม TEST-DATA ได้สถานะถูก, G1 30/31, G3 5/6, G4 data-seq, G5 fail2/poison attempts=3, G6 200/201 + Retry-After 60, G8 9/10/11, report+CSV, สิทธิ์ G12, upstream 2 แถว และ nginx_access.log มี 2 upstream, docker compose stop mock-ai-1 แล้ว 20 รายการไม่ ERROR, BUG_MODE=1 ทำให้ผิด 3 กติกา · บันทึกผลใน TEST.md · แก้ไฟล์ของบล็อกอื่นได้\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/sitegate/app/web/dispatcher/index.ts (ผลของ B06: Outbox Dispatcher (G4 4:1, G5 ลองซ้ำ 3 ครั้ง, telemetry))\n- /workspace/plans/sitegate/app/web/app/results/page.tsx (ผลของ B08: หน้าเว็บทุกเส้นทางพร้อม data-testid และ build-stamp)\n- /workspace/plans/sitegate/app/ai/loadgen/loadgen.py (ผลของ B11: loadgen, failover, summarize (คำนวณ summary.json ตามนิยาม hw_checker))\n- /workspace/plans/sitegate/app/dashboard/server.mjs (ผลของ B12: Live Training Dashboard และเครื่องมือหลักฐาน (Vast screenshot, timelapse, backcheck, GIF))\nบล็อกนี้เป็นบล็อกรวมระบบ/ทดสอบสุดท้าย (รันคนเดียว) แก้ไฟล์ของบล็อกอื่นได้เท่าที่จำเป็นเพื่อรวมและทดสอบ\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่"
+   }
+  ],
+  "order": [
+   "B01",
+   "B02",
+   "B03",
+   "B09",
+   "B04",
+   "B05",
+   "B12",
+   "B07",
+   "B06",
+   "B10",
+   "B08",
+   "B11",
+   "B13"
+  ]
+ },
+ "workers": {
+  "yolo1": {
+   "tokens": 7517646,
+   "calls": 5
+  },
+  "yolo2": {
+   "tokens": 19297080,
+   "calls": 9
+  },
+  "ayolo1": {
+   "tokens": 1227517,
+   "calls": 4
+  },
+  "ayolo4": {
+   "tokens": 5456288,
+   "calls": 4
+  },
+  "ayolo5": {
+   "tokens": 875645,
+   "calls": 2
+  }
+ },
+ "ready": {
+  "ayolo1": {
+   "status": "ready",
+   "detail": "real call OK (6.38s)",
+   "ts": "2026-12-21T19:39:48+07:00"
+  },
+  "ayolo4": {
+   "status": "ready",
+   "detail": "real call OK (7.62s)",
+   "ts": "2026-12-21T19:39:50+07:00"
+  },
+  "yolo1": {
+   "status": "ready",
+   "detail": "real call OK (2.78s)",
+   "ts": "2026-12-21T19:39:45+07:00"
+  },
+  "yolo2": {
+   "status": "ready",
+   "detail": "real call OK (2.75s)",
+   "ts": "2026-12-21T19:39:45+07:00"
+  },
+  "ayolo5": {
+   "status": "ready",
+   "detail": "real call OK (7.13s)",
+   "ts": "2026-12-21T19:39:49+07:00"
+  }
+ },
+ "worker_moves": [],
+ "lead_history": [],
+ "checkpoints": [],
+ "opts": {
+  "workers": [
+   "yolo1",
+   "yolo2",
+   "ayolo1",
+   "ayolo4",
+   "ayolo5"
+  ],
+  "max_per_account": 3,
+  "max_total": 8,
+  "worker_token_budget": null,
+  "quota_threshold": 75.0,
+  "simulate_limit": []
+ }
+}

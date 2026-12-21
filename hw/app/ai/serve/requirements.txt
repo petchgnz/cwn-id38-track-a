@@ -1,0 +1,7 @@
+# ai/serve + ai/eval dependencies (on rented GPU: torch/ultralytics already installed from ai/train)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+httpx>=0.27.0
+requests>=2.31.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
