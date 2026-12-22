@@ -3,7 +3,7 @@
 - **เวลา:** 2026-12-21 22:33:12 UTC · phase `serve` · Vast.ai instance `67196424` (2× RTX 3090)
 - **เส้นทาง:** เว็บบนเครื่องเรา (`AI_MODE=gpu`, `AI_BASE_URL=http://host.docker.internal:18080`) → SSH tunnel → NGINX `:8080` (c3: 2 GPU × 4 process) → `serve.py`
 - **รายการที่ส่ง:** 10 รายการแรกของ `ORDER` (ไอดีของชุดวัดผลลับเรียงตาม `sha256("6aagwb3d9ukn:<id>")`) ส่งเป็นชุดปกติ 1 ชุดโดย `staff1`
-- **ภาพ:** [`evidence/gif/gpu-e2e.gif`](../../../evidence/gif/gpu-e2e.gif) · เห็น `build-stamp` (ป้ายเครื่อง · `AI_MODE=gpu` · commit · instance id · เวลา UTC) และหน้า `/telemetry` ที่ upstream ทั้ง 8 ตัวของ 2 กลุ่ม GPU เป็น `up`
+- **ภาพ:** [`evidence/gif/gpu-e2e.gif`](../../evidence/gif/gpu-e2e.gif) · เห็น `build-stamp` (ป้ายเครื่อง · `AI_MODE=gpu` · commit · instance id · เวลา UTC) และหน้า `/telemetry` ที่ upstream ทั้ง 8 ตัวของ 2 กลุ่ม GPU เป็น `up`
 - **ตรวจกับล็อก:** `request_id` ทั้ง 10 รายการพบใน `results/serving/nginx_access.log` รายการละ 1 บรรทัด (`grep -c "^<request_id>|"` = 1 ทุกตัว)
 
 | ลำดับ ORDER | ไฟล์ | สถานะ | upstream | request_id |
