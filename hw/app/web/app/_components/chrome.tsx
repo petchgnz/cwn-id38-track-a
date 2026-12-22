@@ -1,4 +1,5 @@
 /** Shared page chrome (logo, header, build-stamp) — same markup as /results. */
+import { shortCommit } from '@/lib/git-commit';
 import { pagesFor, type Role } from '@/lib/access';
 import type { SessionUser } from '@/lib/auth';
 import LogoutButton from './LogoutButton';
@@ -41,7 +42,7 @@ function utcStamp(d: Date): string {
 export function BuildStamp() {
   const tag = (process.env.STUDENT_TAG || 'hw-38a-6aagwb').trim();
   const mode = (process.env.AI_MODE || 'mock').trim();
-  const commit = (process.env.GIT_COMMIT || 'dev').trim().slice(0, 7) || 'dev';
+  const commit = shortCommit();
   const vast = (process.env.VAST_INSTANCE_ID || '').trim();
   const showVast = mode === 'gpu';
   return (

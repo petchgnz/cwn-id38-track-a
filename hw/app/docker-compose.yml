@@ -97,6 +97,7 @@ services:
       TZ: ${TZ:-Asia/Bangkok}
     volumes:
       - uploads:/data/uploads
+      - ../../.git:/repo-git:ro   # build-stamp อ่านรหัส commit จาก repo (อ่านอย่างเดียว)
     extra_hosts:
       - "host.docker.internal:host-gateway"
     depends_on:

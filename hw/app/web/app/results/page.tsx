@@ -10,6 +10,7 @@
  * next/script loop keeps rows live and runs the override dialog. It is idempotent across client-side
  * navigations: it starts once per tab and only acts while #sg-results is on the page.
  */
+import { shortCommit } from '@/lib/git-commit';
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import { cookies } from 'next/headers';
@@ -166,7 +167,7 @@ function Logo({ size = 36 }: { size?: number }) {
 function BuildStamp() {
   const tag = (process.env.STUDENT_TAG || 'hw-38a-6aagwb').trim();
   const mode = (process.env.AI_MODE || 'mock').trim();
-  const commit = (process.env.GIT_COMMIT || 'dev').trim().slice(0, 7) || 'dev';
+  const commit = shortCommit();
   const vast = (process.env.VAST_INSTANCE_ID || '').trim();
   const showVast = mode === 'gpu';
   return (
