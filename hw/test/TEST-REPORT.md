@@ -10,6 +10,8 @@
 
 ## 1. ข้อสรุป
 
+> **ผลสุดท้ายหลังแก้เว็บ:** ตัวเลขในหัวข้อนี้และตารางรายข้อเป็นผลของรอบหลักก่อนแก้ · `TC-SYS-02` ล้มเพราะ build-stamp แสดง commit `dev` · แก้ใน commit `7462395` แล้วรัน `TC-SYS-02` ซ้ำผ่าน · ผลรวมสุดท้าย **64 / 64 ผ่าน** และไม่มีข้อบกพร่องเปิดค้าง (ดูภาคผนวกท้ายรายงาน)
+
 | รายการ | ผล |
 |---|---|
 | Test Case ที่รัน | **64 / 64** (รอบ 1 และรอบ 2 ครบทั้งคู่) |
@@ -230,3 +232,4 @@ cd ../../app/web && npm ci && npm test                # Vitest (X-4b)
 - **การแก้:** commit `7462395` เพิ่ม `web/lib/git-commit.ts` ให้ build-stamp (`chrome.tsx` และ `/results`) อ่านรหัส commit จาก `.git` ของ repo ที่ mount แบบอ่านอย่างเดียว (`../../.git:/repo-git:ro` ใน `docker-compose.yml`) เมื่อไม่ได้ตั้ง `GIT_COMMIT`
 - **ทดสอบซ้ำ:** 2026-12-22T04:18:13Z รัน `npx playwright test -g "TC-SYS-02"` กับเว็บที่ build ใหม่ (`data-commit="7462395"`) → **ผ่าน** (expected 1 · unexpected 0) · ผลดิบ `test/evidence/run/rerun-TC-SYS-02.json` · GIF `evidence/gif/TC-SYS-02.gif` สร้างใหม่จากรอบนี้
 - **ผลรวมหลังแก้:** ผ่าน **64 / 64 = 100 %** · DEF-01 ปิดแล้ว · ข้อบกพร่องที่ยังเปิด **0** · Bug hunt จับได้ 3 / 3 ตาม `BUG-HUNT.md`
+- **รันชุดเต็มซ้ำบน build ที่แก้แล้ว:** 2026-12-22T04:25:58Z รัน Playwright ครบ 64 TC ด้วย `BUG_MODE=0` บน commit `7462395` → **ผ่าน 64 / 64** · flaky 0 · ใช้เวลา 183 s · ผลดิบ `test/evidence/run/results-final.json`

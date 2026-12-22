@@ -1,6 +1,6 @@
 # เปรียบเทียบโมเดลและวิเคราะห์ข้อผิดพลาด · SiteGate (M4 · `hw-38a-6aagwb`)
 
-- **โมเดล:** baseline = `yolo11s.pt` ก่อนเทรน (คลาสเดิม → map คลาส) · trained = `best.pt` (เลือกจาก val-log บน split validation เท่านั้น)
+- **โมเดล:** baseline = `baseline.pt` (checkpoint จบ epoch 3 ของการเทรนรอบเดียวกัน ตาม `model-card.json` `baseline_epoch: 3` และ `train-config.json`) · โมเดลตั้งต้นคือ `yolo11s.pt` · trained = `best.pt` (เลือกจาก val-log บน split validation เท่านั้น)
 - **ค่าที่ใช้:** `imgsz=640` · `conf_threshold=0.19` (argmax f1_no_hardhat of trained model on validation, grid 0.10-0.90 step 0.01; ties -> higher status_agreement -> middle of tied range) · `iou_nms=0.7`
 
 ## 1. ตัวชี้วัดบน validation (N = 114, ภาพที่มีคนไม่ใส่หมวก 37 ภาพ)
