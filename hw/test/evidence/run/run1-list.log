@@ -1,0 +1,109 @@
+npm notice run sitegate-e2e@1.0.0 npx
+npm notice run 'playwright' test
+
+Running 64 tests using 1 worker
+
+  ✓   1 [chromium] › 01-auth-acl-sys.spec.ts:25:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-AUTH-01 ล็อกอินครบ 4 บัญชี ตรวจหน้าแรกตามบทบาท cookie sg_session และ /api/auth/me (1.3s)
+  ✓   2 [chromium] › 01-auth-acl-sys.spec.ts:48:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-AUTH-02 ล็อกอินไม่สำเร็จ (รหัสผิดและบัญชีไม่มีอยู่) ต้องแสดง login-error เหมือนกันและไม่ได้ cookie (580ms)
+  ✓   3 [chromium] › 01-auth-acl-sys.spec.ts:87:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-AUTH-03 ออกจากระบบแล้ว cookie เดิมต้องถูกเพิกถอนฝั่งเซิร์ฟเวอร์ (512ms)
+  ✓   4 [chromium] › 01-auth-acl-sys.spec.ts:120:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-ACL-01 ไม่ล็อกอินเข้าหน้าเว็บและเรียก 7 API ต้องถูกกันและไม่เพิ่มรายการ (443ms)
+  ✓   5 [chromium] › 01-auth-acl-sys.spec.ts:169:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-ACL-02 แยกสิทธิ์ตามหน่วยงาน staff1 (U1) และ staff2 (U2) เห็นเฉพาะไซต์ตัวเองและไม่เห็นปุ่มแก้ผล (1.8s)
+  ✓   6 [chromium] › 01-auth-acl-sys.spec.ts:215:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-ACL-03 staff1 ห้ามเข้า /report /telemetry และห้ามเรียก API รายงาน telemetry หรือแก้ผล (1.2s)
+  ✓   7 [chromium] › 01-auth-acl-sys.spec.ts:264:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-ACL-04 admin1 เข้าได้เฉพาะ /telemetry ห้ามส่งงาน ดูรายการ ดูรายงาน หรือแก้ผล (1.5s)
+  ✓   8 [chromium] › 01-auth-acl-sys.spec.ts:321:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-ACL-05 reviewer1 เห็นทั้ง U1 และ U2 เรียงใหม่อยู่บน มีปุ่มแก้ผล ดูรายงานได้ แต่ห้ามส่งงานหรือดู telemetry (1.4s)
+  ✓   9 [chromium] › 01-auth-acl-sys.spec.ts:368:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-SYS-01 ตรวจ build-stamp ครบทั้ง 5 หน้าและ /api/health ตอบ 200 ok (1.2s)
+  ✘  10 [chromium] › 01-auth-acl-sys.spec.ts:417:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-SYS-02 ตรวจ data-commit ของ build-stamp ต้องเป็นรหัส commit สั้น 7-12 ตัวเลขฐาน 16 ตาม FR-11 (269ms)
+  ✓  11 [chromium] › 02-submit-outbox.spec.ts:23:3 › 6.2 ส่งงานและ Outbox › TC-G1-01 ค่าขอบล่างขนาดชุด 0 (ปฏิเสธ) · 1 (รับ) · 2 (รับ) (1.4s)
+  ✓  12 [chromium] › 02-submit-outbox.spec.ts:68:3 › 6.2 ส่งงานและ Outbox › TC-G1-02 ค่าขอบบนขนาดชุด 29 (รับ) · 30 (รับ) · 31 (ปฏิเสธทั้งชุด) (3.8s)
+  ✓  13 [chromium] › 02-submit-outbox.spec.ts:110:3 › 6.2 ส่งงานและ Outbox › TC-G2-01 ค่าขอบขนาดไฟล์ 5,242,879 · 5,242,880 (รับ) · 5,242,881 ไบต์ (ปฏิเสธ) (2.7s)
+  ✓  14 [chromium] › 02-submit-outbox.spec.ts:158:3 › 6.2 ส่งงานและ Outbox › TC-G2-02 ชนิดไฟล์ PNG (รับ) · GIF (ปฏิเสธ) · ไฟล์ปลอมปน JPEG จริง (ปฏิเสธแบบ atomic) (839ms)
+  ✓  15 [chromium] › 02-submit-outbox.spec.ts:210:3 › 6.2 ส่งงานและ Outbox › TC-G3-01 ค่าขอบชุดด่วน 4 (รับ) · 5 (รับ) · 6 (ปฏิเสธ) และชุดปกติ 6 (รับ) พร้อมรีเซ็ต checkbox ทุกชุด (1.9s)
+  ✓  16 [chromium] › 02-submit-outbox.spec.ts:256:3 › 6.2 ส่งงานและ Outbox › TC-OUTBOX-01 ตรวจสถานะ QUEUED ขณะหยุด Dispatcher (รายงาน total=0 · pending=3) และเปลี่ยนเป็น OK หลังเปิด (4.3s)
+  ✓  17 [chromium] › 03-dispatcher.spec.ts:58:3 › 6.3 Dispatcher: ลำดับ 4 : 1 · ลองซ้ำ 3 ครั้ง · เพดาน 429 › TC-G4-01 ลำดับด่วน 4 : ปกติ 1 (ปกติ 10 · ด่วน 5 + 5) ตรวจ data-seq 1-20 ตามลำดับ (2.0s)
+  ✓  18 [chromium] › 03-dispatcher.spec.ts:137:3 › 6.3 Dispatcher: ลำดับ 4 : 1 · ลองซ้ำ 3 ครั้ง · เพดาน 429 › TC-G4-02 ไม่มีปกติรอ รายการด่วนหยิบติดกันได้ไม่จำกัด (ด่วน 5 + 3 -> seq 1-8) (1.3s)
+  ✓  19 [chromium] › 03-dispatcher.spec.ts:181:3 › 6.3 Dispatcher: ลำดับ 4 : 1 · ลองซ้ำ 3 ครั้ง · เพดาน 429 › TC-G5-01 ลองซ้ำ 3 ครั้ง: ok (1) · fail2 (3 -> OK) · poison (3 -> ERROR) และตรวจล็อก NGINX (2.2s)
+  ✓  20 [chromium] › 03-dispatcher.spec.ts:240:3 › 6.3 Dispatcher: ลำดับ 4 : 1 · ลองซ้ำ 3 ครั้ง · เพดาน 429 › TC-G5-02 ส่งไฟล์ poison ซ้ำ 2 ครั้งแยกชุด ได้ 2 รายการต่าง id เป็น ERROR attempts=3 และล็อก 500 = 6 บรรทัด (3.4s)
+  ✓  21 [chromium] › 03-dispatcher.spec.ts:287:3 › 6.3 Dispatcher: ลำดับ 4 : 1 · ลองซ้ำ 3 ครั้ง · เพดาน 429 › TC-G6-01 ค่าขอบเพดานคิวปกติ 199 (รับ) · 200 (รับ) · 201 (HTTP 429 Retry-After: 60) (1.5s)
+  ✓  22 [chromium] › 03-dispatcher.spec.ts:336:3 › 6.3 Dispatcher: ลำดับ 4 : 1 · ลองซ้ำ 3 ครั้ง · เพดาน 429 › TC-G6-02 สูตร Retry-After (เกิน 8/9/16/17 -> 60/120/120/180) และชุดด่วน 5 ยังรับได้ขณะคิวปกติเต็ม (1.5s)
+  ✓  23 [chromium] › 03-dispatcher.spec.ts:391:3 › 6.3 Dispatcher: ลำดับ 4 : 1 · ลองซ้ำ 3 ครั้ง · เพดาน 429 › TC-G6-03 ส่งพร้อมกัน 2 ชุดขนาด 5 ที่ P_queue = 195 ต้องรับได้เพียง 1 ชุด (201 x1 · 429 x1) และ pending = 200 พอดี (1.1s)
+  ✓  24 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R1-1 R1 เส้น NH=1 ต่ำกว่าเส้น (NH=0) -> OK (1.7s)
+  ✓  25 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R1-2 R1 เส้น NH=1 เท่ากับเส้น (NH=1) -> ALERT (1.7s)
+  ✓  26 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R1-3 R1 เส้น NH=1 สูงกว่าเส้น (NH=2) -> ALERT (1.7s)
+  ✓  27 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R2-1 R2 เส้น NM=1 ต่ำกว่าเส้น (NM=0 มีข้อความต่อท้าย) -> OK (1.7s)
+  ✓  28 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R2-2 R2 เส้น NM=1 เท่ากับเส้น / NM=2 ต่ำกว่าเส้น (NM=1) -> WARN (1.8s)
+  ✓  29 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R2-3 R2 เส้น NM=2 เท่ากับเส้น (NM=2) -> ALERT (1.9s)
+  ✓  30 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R2-4 R2 เส้น NM=2 สูงกว่าเส้น (NM=3) -> ALERT (1.9s)
+  ✓  31 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R3-1 R3 เส้น 50% ต่ำกว่าเส้น (1/4 = 25%) -> WARN (1.7s)
+  ✓  32 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R3-2 R3 เส้น 50% เท่ากับเส้น (2/4 = 50%) -> WARN (1.7s)
+  ✓  33 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R3-3 R3 เส้น 50% สูงกว่าเส้น (3/4 = 75%) -> ALERT (1.8s)
+  ✓  34 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R3-4 R3 ยืนยันการเทียบจำนวนเต็มกับ P อื่น (40%/60%/50%/100%/P=0) (2.0s)
+  ✓  35 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R4-1 R4 เส้น P=1 ต่ำกว่าเส้น (P=0) -> INVALID (1.8s)
+  ✓  36 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R4-2 R4 เส้น P=1 เท่ากับเส้น (P=1) -> OK (1.8s)
+  ✓  37 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R4-3 R4 เส้น P=1 สูงกว่าเส้น (P=2) -> OK (1.8s)
+  ✓  38 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R4-4 R4 เส้น P=16 ต่ำกว่าเส้น (P=15) -> OK (1.8s)
+  ✓  39 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R4-5 R4 เส้น P=16 เท่ากับเส้น (P=16) -> INVALID (1.8s)
+  ✓  40 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-R4-6 R4 เส้น P=16 สูงกว่าเส้น (P=17) -> INVALID (1.8s)
+  ✓  41 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-PRI-1 G7 ลำดับสถานะ R4 INVALID ชนะ R1 ALERT (1.7s)
+  ✓  42 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-PRI-2 G7 ลำดับสถานะ R3 ALERT ชนะ R2 WARN (1.7s)
+  ✓  43 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-PRI-3 G7 Decision Table (WARN+WARN · R1+R2 · R2 ALERT+R3 WARN · R4+ALL) (2.0s)
+  ✓  44 [chromium] › 04-rules.spec.ts:163:5 › 6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock › TC-MOCK-1 ค่าตั้งต้น mock (ชื่อไฟล์ gate.jpg ไม่ตรงรูปแบบ -> P3 H0 M0 V0 -> OK) (1.7s)
+  ✓  45 [chromium] › tc-part2-artifacts.spec.ts:61:3 › 6.7 ไฟล์ผลของระยะ M/C (FR-14 · FR-15) › TC-ART-01: ตรวจความครบและรูปแบบไฟล์ผลระยะ M ใน hw/results/train/ (956ms)
+  ✓  46 [chromium] › tc-part2-artifacts.spec.ts:178:3 › 6.7 ไฟล์ผลของระยะ M/C (FR-14 · FR-15) › TC-ART-02: ตรวจความครบและรูปแบบไฟล์ผลระยะ C ใน hw/results/quality/ และ serving/ (941ms)
+  ✓  47 [chromium] › tc-part2-report-telemetry.spec.ts:80:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-G9-01: รายงานรายวันไม่นับ INVALID/ERROR (9/10 = 90.0 ไม่แดง · U2 เป็น NA) (2.3s)
+  ✓  48 [chromium] › tc-part2-report-telemetry.spec.ts:119:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-G9-02: รายงานใช้สถานะหลังแก้ผล (OK → ALERT ทำให้ U1 เป็น 80.0 สีแดง) (2.5s)
+  ✓  49 [chromium] › tc-part2-report-telemetry.spec.ts:162:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-G10-01: ค่าขอบสีแดง 3 จุด (89.9 แดง · 90.0 ไม่แดง · 90.1 ไม่แดง) (8.0s)
+  ✓  50 [chromium] › tc-part2-report-telemetry.spec.ts:241:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-G9-03: ปัดครึ่งขึ้นจำนวนเต็ม 1,799/2,000 = 89.95% → 90.0 ไม่แดง และตรง CSV (1.7s)
+  ✓  51 [chromium] › tc-part2-report-telemetry.spec.ts:287:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-G9-04: ปัดทศนิยม 2/3 = 66.7 (แดง) และ D=0 (INVALID+ERROR) = NA ไม่แดง (2.3s)
+  ✓  52 [chromium] › tc-part2-report-telemetry.spec.ts:340:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-RPT-01: สลับวันที่รายงาน (เมื่อวาน/วันนี้) แยกตามวันเวลาไทย Asia/Bangkok (1.5s)
+  ✓  53 [chromium] › tc-part2-report-telemetry.spec.ts:411:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-G11-01: ดาวน์โหลด CSV ตรงลำดับ 9 คอลัมน์ ตัวเลขตรง report-row และ Content-Type text/csv (2.9s)
+  ✓  54 [chromium] › tc-part2-report-telemetry.spec.ts:487:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-TEL-01: หน้า /telemetry อัปเดต pending อัตโนมัติโดยไม่รีโหลด ไม่นับงานด่วน และแสดง 2 upstream (4.7s)
+  ✓  55 [chromium] › tc-part2-report-telemetry.spec.ts:553:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-LB-01: ส่ง 30 ไฟล์กระจายโหลด 2 upstream ครบใน 60 วินาทีและตรงล็อก NGINX (2.2s)
+  ✓  56 [chromium] › tc-part2-report-telemetry.spec.ts:603:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-FO-01: หยุด mock-ai-1 แล้วส่ง 20 ไฟล์ไม่เกิด ERROR และคืนสภาพกลับมา up รับงานจริง (44.3s)
+  ✓  57 [chromium] › tc-part2-report-telemetry.spec.ts:700:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-TAPI-01: Test API ปฏิเสธเมื่อไม่มี key หรือ key ผิด (403) และ reset คืน seq=1 เมื่อ key ถูก (2.3s)
+  ✓  58 [chromium] › tc-part2-report-telemetry.spec.ts:775:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-SEC-01: NGINX ปฏิเสธคำขอ /v1/detect ที่ไม่มีหรือผิด Bearer key (401) และไม่มี key ใน nginx.conf (1.2s)
+  ✓  59 [chromium] › tc-part2-report-telemetry.spec.ts:835:3 › 6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11) › TC-BUG-01: ไม่เปิดเผยสถานะ BUG_MODE บนหน้าเว็บทั้ง 5 หน้าและ /api/health (1.1s)
+  ✓  60 [chromium] › tc-part2-results-override.spec.ts:25:3 › 6.5 หน้าผลและการแก้ผล (FR-06 · FR-07 · G8) › TC-RES-01: หน้า /results แสดง 305 แถวในหน้าเดียว ไม่แบ่งหน้า ใหม่อยู่บนสุด (16.8s)
+  ✓  61 [chromium] › tc-part2-results-override.spec.ts:82:3 › 6.5 หน้าผลและการแก้ผล (FR-06 · FR-07 · G8) › TC-RES-02: ตรวจ data-* ครบทุกช่องและร่องรอย request_id/upstream ตรงล็อก NGINX (2.2s)
+  ✓  62 [chromium] › tc-part2-results-override.spec.ts:143:3 › 6.5 หน้าผลและการแก้ผล (FR-06 · FR-07 · G8) › TC-G8-01: แก้ผลด้วยเหตุผลต่ำกว่าเส้น 10 ตัวอักษร (4 · 9 ASCII · 9 ไทย) ต้องปฏิเสธ (3.1s)
+  ✓  63 [chromium] › tc-part2-results-override.spec.ts:200:3 › 6.5 หน้าผลและการแก้ผล (FR-06 · FR-07 · G8) › TC-G8-02: แก้ผลด้วยเหตุผล 10 และ 11 ตัวอักษร รักษา original_status และบันทึกประวัติแบบ append-only (2.8s)
+  ✓  64 [chromium] › tc-part2-results-override.spec.ts:265:3 › 6.5 หน้าผลและการแก้ผล (FR-06 · FR-07 · G8) › TC-G8-03: ห้ามแก้ผลรายการสถานะ ERROR และรายการที่ยัง QUEUED (3.4s)
+
+
+  1) [chromium] › 01-auth-acl-sys.spec.ts:417:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-SYS-02 ตรวจ data-commit ของ build-stamp ต้องเป็นรหัส commit สั้น 7-12 ตัวเลขฐาน 16 ตาม FR-11 
+
+    Error: expect(received).toMatch(expected)
+
+    Expected pattern: /^[0-9a-f]{7,12}$/
+    Received string:  "dev"
+
+      423 |     await expect(stamp).toBeVisible();
+      424 |     const commit = (await stamp.getAttribute('data-commit')) ?? '';
+    > 425 |     expect(commit).toMatch(/^[0-9a-f]{7,12}$/);
+          |                    ^
+      426 |   });
+      427 | });
+      428 |
+        at /workspace/plans/sitegate-d/app/hw/test/e2e/01-auth-acl-sys.spec.ts:425:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/01-auth-acl-sys-6-1-เข้าสู-1794b-7-12-ตัวเลขฐาน-16-ตาม-FR-11-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/01-auth-acl-sys-6-1-เข้าสู-1794b-7-12-ตัวเลขฐาน-16-ตาม-FR-11-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/01-auth-acl-sys-6-1-เข้าสู-1794b-7-12-ตัวเลขฐาน-16-ตาม-FR-11-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/01-auth-acl-sys-6-1-เข้าสู-1794b-7-12-ตัวเลขฐาน-16-ตาม-FR-11-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/01-auth-acl-sys-6-1-เข้าสู-1794b-7-12-ตัวเลขฐาน-16-ตาม-FR-11-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › 01-auth-acl-sys.spec.ts:417:3 › 6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp › TC-SYS-02 ตรวจ data-commit ของ build-stamp ต้องเป็นรหัส commit สั้น 7-12 ตัวเลขฐาน 16 ตาม FR-11 
+  63 passed (3.1m)
+exit=1

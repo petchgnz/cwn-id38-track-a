@@ -1,0 +1,2837 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/plans/sitegate-d/app/hw/test/e2e/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/workspace/plans/sitegate-d/app/hw/test/e2e/playwright.config.ts",
+    "rootDir": "/workspace/plans/sitegate-d/app/hw/test/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "/workspace/plans/sitegate-d/app/hw/test/e2e/global-setup.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/workspace/plans/sitegate-d/app/hw/test/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/.*\\.spec\\.ts/"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/workspace/plans/sitegate-d/app/hw/test/e2e",
+        "snapshotDir": "/workspace/plans/sitegate-d/app/hw/test/e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 600
+          },
+          "video": "on",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "launchOptions": {},
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "01-auth-acl-sys.spec.ts",
+      "file": "01-auth-acl-sys.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "6.1 เข้าสู่ระบบ สิทธิ์ และ build-stamp",
+          "file": "01-auth-acl-sys.spec.ts",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-AUTH-01 ล็อกอินครบ 4 บัญชี ตรวจหน้าแรกตามบทบาท cookie sg_session และ /api/auth/me",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1275,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:42.275Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-13e12--sg-session-และ-api-auth-me-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-21c39a25538670688543",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "TC-AUTH-02 ล็อกอินไม่สำเร็จ (รหัสผิดและบัญชีไม่มีอยู่) ต้องแสดง login-error เหมือนกันและไม่ได้ cookie",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 580,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:43.624Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-7f507-r-เหมือนกันและไม่ได้-cookie-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-07be507fd9fb50b5512a",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 48,
+              "column": 3
+            },
+            {
+              "title": "TC-AUTH-03 ออกจากระบบแล้ว cookie เดิมต้องถูกเพิกถอนฝั่งเซิร์ฟเวอร์",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 512,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:44.208Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-799cb-องถูกเพิกถอนฝั่งเซิร์ฟเวอร์-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-01b6d735f416b16db277",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 87,
+              "column": 3
+            },
+            {
+              "title": "TC-ACL-01 ไม่ล็อกอินเข้าหน้าเว็บและเรียก 7 API ต้องถูกกันและไม่เพิ่มรายการ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 443,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:44.724Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-fdc0a-ต้องถูกกันและไม่เพิ่มรายการ-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-0c46815adaf72e0e4dc1",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 120,
+              "column": 3
+            },
+            {
+              "title": "TC-ACL-02 แยกสิทธิ์ตามหน่วยงาน staff1 (U1) และ staff2 (U2) เห็นเฉพาะไซต์ตัวเองและไม่เห็นปุ่มแก้ผล",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1785,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:45.170Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-b61cc-ต์ตัวเองและไม่เห็นปุ่มแก้ผล-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-308d22a1128a8d83af7e",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 169,
+              "column": 3
+            },
+            {
+              "title": "TC-ACL-03 staff1 ห้ามเข้า /report /telemetry และห้ามเรียก API รายงาน telemetry หรือแก้ผล",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1202,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:46.959Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-2c568--รายงาน-telemetry-หรือแก้ผล-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-264a7abd59f796b0a74e",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 215,
+              "column": 3
+            },
+            {
+              "title": "TC-ACL-04 admin1 เข้าได้เฉพาะ /telemetry ห้ามส่งงาน ดูรายการ ดูรายงาน หรือแก้ผล",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1464,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:48.164Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-af78a-ดูรายการ-ดูรายงาน-หรือแก้ผล-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-1097f6e905e2ec0a6376",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 264,
+              "column": 3
+            },
+            {
+              "title": "TC-ACL-05 reviewer1 เห็นทั้ง U1 และ U2 เรียงใหม่อยู่บน มีปุ่มแก้ผล ดูรายงานได้ แต่ห้ามส่งงานหรือดู telemetry",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1396,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:49.632Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-a2605-่ห้ามส่งงานหรือดู-telemetry-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-b7c88cb00b1a2f7d0abe",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 321,
+              "column": 3
+            },
+            {
+              "title": "TC-SYS-01 ตรวจ build-stamp ครบทั้ง 5 หน้าและ /api/health ตอบ 200 ok",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1172,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:51.031Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-f2c71-้าและ-api-health-ตอบ-200-ok-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-79497b7263444bc95e54",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 368,
+              "column": 3
+            },
+            {
+              "title": "TC-SYS-02 ตรวจ data-commit ของ build-stamp ต้องเป็นรหัส commit สั้น 7-12 ตัวเลขฐาน 16 ตาม FR-11",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 269,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^[0-9a-f]{7,12}$/\u001b[39m\nReceived string:  \u001b[31m\"dev\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^[0-9a-f]{7,12}$/\u001b[39m\nReceived string:  \u001b[31m\"dev\"\u001b[39m\n    at /workspace/plans/sitegate-d/app/hw/test/e2e/01-auth-acl-sys.spec.ts:425:20",
+                        "location": {
+                          "file": "/workspace/plans/sitegate-d/app/hw/test/e2e/01-auth-acl-sys.spec.ts",
+                          "column": 20,
+                          "line": 425
+                        },
+                        "snippet": "  423 |     await expect(stamp).toBeVisible();\n  424 |     const commit = (await stamp.getAttribute('data-commit')) ?? '';\n> 425 |     expect(commit).toMatch(/^[0-9a-f]{7,12}$/);\n      |                    ^\n  426 |   });\n  427 | });\n  428 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/plans/sitegate-d/app/hw/test/e2e/01-auth-acl-sys.spec.ts",
+                            "column": 20,
+                            "line": 425
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^[0-9a-f]{7,12}$/\u001b[39m\nReceived string:  \u001b[31m\"dev\"\u001b[39m\n\n  423 |     await expect(stamp).toBeVisible();\n  424 |     const commit = (await stamp.getAttribute('data-commit')) ?? '';\n> 425 |     expect(commit).toMatch(/^[0-9a-f]{7,12}$/);\n      |                    ^\n  426 |   });\n  427 | });\n  428 |\n    at /workspace/plans/sitegate-d/app/hw/test/e2e/01-auth-acl-sys.spec.ts:425:20"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:52.207Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-1794b-7-12-ตัวเลขฐาน-16-ตาม-FR-11-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-1794b-7-12-ตัวเลขฐาน-16-ตาม-FR-11-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-1794b-7-12-ตัวเลขฐาน-16-ตาม-FR-11-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/01-auth-acl-sys-6-1-เข้าสู-1794b-7-12-ตัวเลขฐาน-16-ตาม-FR-11-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/plans/sitegate-d/app/hw/test/e2e/01-auth-acl-sys.spec.ts",
+                        "column": 20,
+                        "line": 425
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "506b3406f982455d0a17-cb22a205ad6c023eeffd",
+              "file": "01-auth-acl-sys.spec.ts",
+              "line": 417,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02-submit-outbox.spec.ts",
+      "file": "02-submit-outbox.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "6.2 ส่งงานและ Outbox",
+          "file": "02-submit-outbox.spec.ts",
+          "line": 18,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G1-01 ค่าขอบล่างขนาดชุด 0 (ปฏิเสธ) · 1 (รับ) · 2 (รับ)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1432,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:52.804Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/02-submit-outbox-6-2-ส่งงา-9701d-ด-0-ปฏิเสธ-·-1-รับ-·-2-รับ--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "676908016a9ddbd31d60-9366192f9f3505ddc742",
+              "file": "02-submit-outbox.spec.ts",
+              "line": 23,
+              "column": 3
+            },
+            {
+              "title": "TC-G1-02 ค่าขอบบนขนาดชุด 29 (รับ) · 30 (รับ) · 31 (ปฏิเสธทั้งชุด)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3768,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:54.293Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/02-submit-outbox-6-2-ส่งงา-7e687--30-รับ-·-31-ปฏิเสธทั้งชุด--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "676908016a9ddbd31d60-ec2c6049ec514e5d998c",
+              "file": "02-submit-outbox.spec.ts",
+              "line": 68,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-01 ค่าขอบขนาดไฟล์ 5,242,879 · 5,242,880 (รับ) · 5,242,881 ไบต์ (ปฏิเสธ)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2749,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:41:58.068Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/02-submit-outbox-6-2-ส่งงา-4eaea-ับ-·-5-242-881-ไบต์-ปฏิเสธ--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "676908016a9ddbd31d60-8672f3b37f57eab73f88",
+              "file": "02-submit-outbox.spec.ts",
+              "line": 110,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-02 ชนิดไฟล์ PNG (รับ) · GIF (ปฏิเสธ) · ไฟล์ปลอมปน JPEG จริง (ปฏิเสธแบบ atomic)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 839,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:00.821Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/02-submit-outbox-6-2-ส่งงา-ff408-JPEG-จริง-ปฏิเสธแบบ-atomic--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "676908016a9ddbd31d60-0cc49807cd128ba7659c",
+              "file": "02-submit-outbox.spec.ts",
+              "line": 158,
+              "column": 3
+            },
+            {
+              "title": "TC-G3-01 ค่าขอบชุดด่วน 4 (รับ) · 5 (รับ) · 6 (ปฏิเสธ) และชุดปกติ 6 (รับ) พร้อมรีเซ็ต checkbox ทุกชุด",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1852,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:01.664Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/02-submit-outbox-6-2-ส่งงา-ee2ce-พร้อมรีเซ็ต-checkbox-ทุกชุด-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "676908016a9ddbd31d60-82a8900718f7393f29ae",
+              "file": "02-submit-outbox.spec.ts",
+              "line": 210,
+              "column": 3
+            },
+            {
+              "title": "TC-OUTBOX-01 ตรวจสถานะ QUEUED ขณะหยุด Dispatcher (รายงาน total=0 · pending=3) และเปลี่ยนเป็น OK หลังเปิด",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4289,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:03.521Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/02-submit-outbox-6-2-ส่งงา-9fa6d--และเปลี่ยนเป็น-OK-หลังเปิด-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "676908016a9ddbd31d60-1d1a616a243a417ec02a",
+              "file": "02-submit-outbox.spec.ts",
+              "line": 256,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03-dispatcher.spec.ts",
+      "file": "03-dispatcher.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "6.3 Dispatcher: ลำดับ 4 : 1 · ลองซ้ำ 3 ครั้ง · เพดาน 429",
+          "file": "03-dispatcher.spec.ts",
+          "line": 48,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G4-01 ลำดับด่วน 4 : ปกติ 1 (ปกติ 10 · ด่วน 5 + 5) ตรวจ data-seq 1-20 ตามลำดับ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2015,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:07.817Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/03-dispatcher-6-3-Dispatch-6e9b2-ตรวจ-data-seq-1-20-ตามลำดับ-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1620adbf42d883831795-3e02eb26a8717f88ba52",
+              "file": "03-dispatcher.spec.ts",
+              "line": 58,
+              "column": 3
+            },
+            {
+              "title": "TC-G4-02 ไม่มีปกติรอ รายการด่วนหยิบติดกันได้ไม่จำกัด (ด่วน 5 + 3 -> seq 1-8)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1298,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:09.836Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/03-dispatcher-6-3-Dispatch-d63f9-ม่จำกัด-ด่วน-5-3---seq-1-8--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1620adbf42d883831795-ac9d63a3281dcefa54b0",
+              "file": "03-dispatcher.spec.ts",
+              "line": 137,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-01 ลองซ้ำ 3 ครั้ง: ok (1) · fail2 (3 -> OK) · poison (3 -> ERROR) และตรวจล็อก NGINX",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2222,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:11.138Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/03-dispatcher-6-3-Dispatch-e761f-3---ERROR-และตรวจล็อก-NGINX-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1620adbf42d883831795-733936e9599669973b87",
+              "file": "03-dispatcher.spec.ts",
+              "line": 181,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-02 ส่งไฟล์ poison ซ้ำ 2 ครั้งแยกชุด ได้ 2 รายการต่าง id เป็น ERROR attempts=3 และล็อก 500 = 6 บรรทัด",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3434,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:13.364Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/03-dispatcher-6-3-Dispatch-5f711-mpts-3-และล็อก-500-6-บรรทัด-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1620adbf42d883831795-a194be18052d38226b76",
+              "file": "03-dispatcher.spec.ts",
+              "line": 240,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-01 ค่าขอบเพดานคิวปกติ 199 (รับ) · 200 (รับ) · 201 (HTTP 429 Retry-After: 60)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1531,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:16.803Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/03-dispatcher-6-3-Dispatch-a987b-01-HTTP-429-Retry-After-60--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1620adbf42d883831795-80a7f5c8362013532b31",
+              "file": "03-dispatcher.spec.ts",
+              "line": 287,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-02 สูตร Retry-After (เกิน 8/9/16/17 -> 60/120/120/180) และชุดด่วน 5 ยังรับได้ขณะคิวปกติเต็ม",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1543,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:18.338Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/03-dispatcher-6-3-Dispatch-9b7c3-น-5-ยังรับได้ขณะคิวปกติเต็ม-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1620adbf42d883831795-ba04513829300fd109cc",
+              "file": "03-dispatcher.spec.ts",
+              "line": 336,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-03 ส่งพร้อมกัน 2 ชุดขนาด 5 ที่ P_queue = 195 ต้องรับได้เพียง 1 ชุด (201 x1 · 429 x1) และ pending = 200 พอดี",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1114,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:19.886Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/03-dispatcher-6-3-Dispatch-27111-429-x1-และ-pending-200-พอดี-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1620adbf42d883831795-18bc9fc1d3231c472bd0",
+              "file": "03-dispatcher.spec.ts",
+              "line": 391,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04-rules.spec.ts",
+      "file": "04-rules.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "6.4 กติกาสถานะ R1–R4 · G7 · ค่าตั้งต้น mock",
+          "file": "04-rules.spec.ts",
+          "line": 144,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-R1-1 R1 เส้น NH=1 ต่ำกว่าเส้น (NH=0) -> OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1675,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:21.009Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-483b6--NH-1-ต่ำกว่าเส้น-NH-0---OK-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-138fe7fdc8628abfc7ce",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R1-2 R1 เส้น NH=1 เท่ากับเส้น (NH=1) -> ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1708,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:24.404Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-bfd0a--1-เท่ากับเส้น-NH-1---ALERT-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-1a833cfbae6dbbecca50",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R1-3 R1 เส้น NH=1 สูงกว่าเส้น (NH=2) -> ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1708,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:26.115Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-aec2d--1-สูงกว่าเส้น-NH-2---ALERT-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-60e98ba55b47b9afef56",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R2-1 R2 เส้น NM=1 ต่ำกว่าเส้น (NM=0 มีข้อความต่อท้าย) -> OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1711,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:27.826Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-f07c1--NM-0-มีข้อความต่อท้าย---OK-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-fc92f154a8b91607493c",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R2-2 R2 เส้น NM=1 เท่ากับเส้น / NM=2 ต่ำกว่าเส้น (NM=1) -> WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1838,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:29.540Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-3c6fa-M-2-ต่ำกว่าเส้น-NM-1---WARN-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-7b5e67bbc360b386134d",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R2-3 R2 เส้น NM=2 เท่ากับเส้น (NM=2) -> ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1897,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:31.381Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-2660f--2-เท่ากับเส้น-NM-2---ALERT-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-256475c70ce9889c32f2",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R2-4 R2 เส้น NM=2 สูงกว่าเส้น (NM=3) -> ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1874,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:33.284Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-9bd20--2-สูงกว่าเส้น-NM-3---ALERT-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-fd791eccf620b3e48ca7",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R3-1 R3 เส้น 50% ต่ำกว่าเส้น (1/4 = 25%) -> WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1732,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:35.161Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-eee0b-0-ต่ำกว่าเส้น-1-4-25---WARN-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-6c28705208d1a005f99d",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R3-2 R3 เส้น 50% เท่ากับเส้น (2/4 = 50%) -> WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1720,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:36.896Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-83d78-0-เท่ากับเส้น-2-4-50---WARN-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-8e5e9f490cc414569676",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R3-3 R3 เส้น 50% สูงกว่าเส้น (3/4 = 75%) -> ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1846,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:38.619Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-4e135--สูงกว่าเส้น-3-4-75---ALERT-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-a2852b47145b4f6f1d2c",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R3-4 R3 ยืนยันการเทียบจำนวนเต็มกับ P อื่น (40%/60%/50%/100%/P=0)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2028,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:40.468Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-66897-ับ-P-อื่น-40-60-50-100-P-0--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-4cf8b2c212a30dfb21ad",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-1 R4 เส้น P=1 ต่ำกว่าเส้น (P=0) -> INVALID",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1763,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:42.500Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-40aef-1-ต่ำกว่าเส้น-P-0---INVALID-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-f037b4ace15ad1e6fcc6",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-2 R4 เส้น P=1 เท่ากับเส้น (P=1) -> OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1790,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:44.267Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-f1e58-้น-P-1-เท่ากับเส้น-P-1---OK-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-5992aad2c96a29ca13da",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-3 R4 เส้น P=1 สูงกว่าเส้น (P=2) -> OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1778,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:46.063Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-1f6d6-้น-P-1-สูงกว่าเส้น-P-2---OK-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-ae0b01c24bdf2dbf0d11",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-4 R4 เส้น P=16 ต่ำกว่าเส้น (P=15) -> OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1795,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:47.844Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-dcc68--P-16-ต่ำกว่าเส้น-P-15---OK-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-f4f3b1d354b4f0f532b1",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-5 R4 เส้น P=16 เท่ากับเส้น (P=16) -> INVALID",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1814,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:49.642Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-cd480--เท่ากับเส้น-P-16---INVALID-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-5d8874b07537ba9e3e89",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-R4-6 R4 เส้น P=16 สูงกว่าเส้น (P=17) -> INVALID",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1761,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:51.459Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-bc830--สูงกว่าเส้น-P-17---INVALID-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-17b106baaa0a03d5ff3e",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-PRI-1 G7 ลำดับสถานะ R4 INVALID ชนะ R1 ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1669,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:53.223Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-0a4b3-านะ-R4-INVALID-ชนะ-R1-ALERT-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-c343d5e824618bf5a137",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-PRI-2 G7 ลำดับสถานะ R3 ALERT ชนะ R2 WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1723,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:54.896Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-b8383-บสถานะ-R3-ALERT-ชนะ-R2-WARN-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-a26aa07c1272584a12a7",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-PRI-3 G7 Decision Table (WARN+WARN · R1+R2 · R2 ALERT+R3 WARN · R4+ALL)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1977,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:56.623Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-04075--R2-ALERT-R3-WARN-·-R4-ALL--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-8c888a850ac534226de4",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            },
+            {
+              "title": "TC-MOCK-1 ค่าตั้งต้น mock (ชื่อไฟล์ gate.jpg ไม่ตรงรูปแบบ -> P3 H0 M0 V0 -> OK)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1681,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:42:58.604Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/04-rules-6-4-กติกาสถานะ-R1-ca73f-งรูปแบบ---P3-H0-M0-V0---OK--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8d19485eafd1b03d5d64-12de34621cdc816f93dc",
+              "file": "04-rules.spec.ts",
+              "line": 163,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tc-part2-artifacts.spec.ts",
+      "file": "tc-part2-artifacts.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "6.7 ไฟล์ผลของระยะ M/C (FR-14 · FR-15)",
+          "file": "tc-part2-artifacts.spec.ts",
+          "line": 60,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-ART-01: ตรวจความครบและรูปแบบไฟล์ผลระยะ M ใน hw/results/train/",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 956,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:00.295Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-artifacts-6-7-ไฟล-031dc-ระยะ-M-ใน-hw-results-train--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "81f65775a440fe451052-55aae1637c50c5c727af",
+              "file": "tc-part2-artifacts.spec.ts",
+              "line": 61,
+              "column": 3
+            },
+            {
+              "title": "TC-ART-02: ตรวจความครบและรูปแบบไฟล์ผลระยะ C ใน hw/results/quality/ และ serving/",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 941,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:01.255Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-artifacts-6-7-ไฟล-46efb-esults-quality-และ-serving--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "81f65775a440fe451052-644d48945544d6b374c2",
+              "file": "tc-part2-artifacts.spec.ts",
+              "line": 178,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tc-part2-report-telemetry.spec.ts",
+      "file": "tc-part2-report-telemetry.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "6.6 รายงาน CSV /telemetry ความพร้อมใช้ และ Test API (FR-08 · FR-09 · FR-12 · FR-13 · G9–G11)",
+          "file": "tc-part2-report-telemetry.spec.ts",
+          "line": 75,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G9-01: รายงานรายวันไม่นับ INVALID/ERROR (9/10 = 90.0 ไม่แดง · U2 เป็น NA)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2283,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:02.205Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--80423-0-90-0-ไม่แดง-·-U2-เป็น-NA--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-6eff0346ddd9a95cd188",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 80,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-02: รายงานใช้สถานะหลังแก้ผล (OK → ALERT ทำให้ U1 เป็น 80.0 สีแดง)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2464,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:04.491Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--83e4a-T-ทำให้-U1-เป็น-80-0-สีแดง--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-6ff6c122f72d9a35a1b9",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 119,
+              "column": 3
+            },
+            {
+              "title": "TC-G10-01: ค่าขอบสีแดง 3 จุด (89.9 แดง · 90.0 ไม่แดง · 90.1 ไม่แดง)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7985,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:06.959Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--3a98b--90-0-ไม่แดง-·-90-1-ไม่แดง--chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-be2cd253eed878e68242",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 162,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-03: ปัดครึ่งขึ้นจำนวนเต็ม 1,799/2,000 = 89.95% → 90.0 ไม่แดง และตรง CSV",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1720,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:14.950Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--6e2ef-95-→-90-0-ไม่แดง-และตรง-CSV-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-7614d1e37f4de74c015c",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 241,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-04: ปัดทศนิยม 2/3 = 66.7 (แดง) และ D=0 (INVALID+ERROR) = NA ไม่แดง",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2322,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:16.673Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--0edf2-D-0-INVALID-ERROR-NA-ไม่แดง-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-362fb2a2b553124b69fb",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 287,
+              "column": 3
+            },
+            {
+              "title": "TC-RPT-01: สลับวันที่รายงาน (เมื่อวาน/วันนี้) แยกตามวันเวลาไทย Asia/Bangkok",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1454,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:18.999Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--d179e-กตามวันเวลาไทย-Asia-Bangkok-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-102de733eb948cab4956",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 340,
+              "column": 3
+            },
+            {
+              "title": "TC-G11-01: ดาวน์โหลด CSV ตรงลำดับ 9 คอลัมน์ ตัวเลขตรง report-row และ Content-Type text/csv",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2910,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:20.457Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--8eca5-w-และ-Content-Type-text-csv-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-1bd8809953bbce8f4801",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 411,
+              "column": 3
+            },
+            {
+              "title": "TC-TEL-01: หน้า /telemetry อัปเดต pending อัตโนมัติโดยไม่รีโหลด ไม่นับงานด่วน และแสดง 2 upstream",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4738,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:23.371Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--8440a-บงานด่วน-และแสดง-2-upstream-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-27a0dab0c444ed9b0bca",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 487,
+              "column": 3
+            },
+            {
+              "title": "TC-LB-01: ส่ง 30 ไฟล์กระจายโหลด 2 upstream ครบใน 60 วินาทีและตรงล็อก NGINX",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2209,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:28.112Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--d4b7a-น-60-วินาทีและตรงล็อก-NGINX-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-fc9a725e209fb7607630",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 553,
+              "column": 3
+            },
+            {
+              "title": "TC-FO-01: หยุด mock-ai-1 แล้วส่ง 20 ไฟล์ไม่เกิด ERROR และคืนสภาพกลับมา up รับงานจริง",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 44303,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:43:30.329Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--ffc52-คืนสภาพกลับมา-up-รับงานจริง-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-2175d60ad37592fd066a",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 603,
+              "column": 3
+            },
+            {
+              "title": "TC-TAPI-01: Test API ปฏิเสธเมื่อไม่มี key หรือ key ผิด (403) และ reset คืน seq=1 เมื่อ key ถูก",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2306,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:44:14.633Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--34b0e-set-คืน-seq-1-เมื่อ-key-ถูก-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-0a78403574dc2b945958",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 700,
+              "column": 3
+            },
+            {
+              "title": "TC-SEC-01: NGINX ปฏิเสธคำขอ /v1/detect ที่ไม่มีหรือผิด Bearer key (401) และไม่มี key ใน nginx.conf",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1218,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:44:16.943Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--d56f7--และไม่มี-key-ใน-nginx-conf-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-6dd2cd4b67ce79778965",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 775,
+              "column": 3
+            },
+            {
+              "title": "TC-BUG-01: ไม่เปิดเผยสถานะ BUG_MODE บนหน้าเว็บทั้ง 5 หน้าและ /api/health",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1114,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:44:18.166Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-report-telemetry--70405-็บทั้ง-5-หน้าและ-api-health-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25604779293174ab0895-522cfe9829f115f972f6",
+              "file": "tc-part2-report-telemetry.spec.ts",
+              "line": 835,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tc-part2-results-override.spec.ts",
+      "file": "tc-part2-results-override.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "6.5 หน้าผลและการแก้ผล (FR-06 · FR-07 · G8)",
+          "file": "tc-part2-results-override.spec.ts",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-RES-01: หน้า /results แสดง 305 แถวในหน้าเดียว ไม่แบ่งหน้า ใหม่อยู่บนสุด",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16800,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:44:19.291Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-results-override--b1e43-ว-ไม่แบ่งหน้า-ใหม่อยู่บนสุด-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c7c03be8a6f856614f0b-933ce440a9e38343ef0e",
+              "file": "tc-part2-results-override.spec.ts",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "TC-RES-02: ตรวจ data-* ครบทุกช่องและร่องรอย request_id/upstream ตรงล็อก NGINX",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2242,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:44:36.097Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-results-override--83cfb-t-id-upstream-ตรงล็อก-NGINX-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c7c03be8a6f856614f0b-c5f9a1178c92f82e78fd",
+              "file": "tc-part2-results-override.spec.ts",
+              "line": 82,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-01: แก้ผลด้วยเหตุผลต่ำกว่าเส้น 10 ตัวอักษร (4 · 9 ASCII · 9 ไทย) ต้องปฏิเสธ",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3069,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:44:38.344Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-results-override--3bcdc--9-ASCII-·-9-ไทย-ต้องปฏิเสธ-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c7c03be8a6f856614f0b-19a3566cc817f4d7c6a9",
+              "file": "tc-part2-results-override.spec.ts",
+              "line": 143,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-02: แก้ผลด้วยเหตุผล 10 และ 11 ตัวอักษร รักษา original_status และบันทึกประวัติแบบ append-only",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2762,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:44:41.418Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-results-override--003c9-ันทึกประวัติแบบ-append-only-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c7c03be8a6f856614f0b-0c6a12e0062ca42e1fa1",
+              "file": "tc-part2-results-override.spec.ts",
+              "line": 200,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-03: ห้ามแก้ผลรายการสถานะ ERROR และรายการที่ยัง QUEUED",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3414,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:44:44.192Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/workspace/plans/sitegate-d/app/hw/test/e2e/test-results/tc-part2-results-override--dcafe-RROR-และรายการที่ยัง-QUEUED-chromium/video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c7c03be8a6f856614f0b-d10b9f028ea97b6fd22d",
+              "file": "tc-part2-results-override.spec.ts",
+              "line": 265,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-22T03:41:41.791Z",
+    "duration": 185910.499,
+    "expected": 63,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

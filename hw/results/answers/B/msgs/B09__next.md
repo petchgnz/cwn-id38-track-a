@@ -1,0 +1,3 @@
+B09 progress: read spec. Plan: ai/train/{common.py,download.py,make_split.py,train.py,val_eval.py,prepare_data.py,eval_val.py,requirements.txt,README.md}. venv at ai/train/.venv (CPU) for smoke test.
+- 15:07 written: common.py download.py make_split.py train.py val_eval.py. smoke (train --smoke, make_split --allow-any-count, val_eval --smoke) PASS. resume test (runs/rtest) running. TODO: prepare_data.py/eval_val.py aliases (DESIGN names), requirements.txt, README.md.
+- 15:17 DONE. All files in ai/train written; smoke + resume tests pass; lint clean. Smoke artefacts in ai/train/runs/smoke/ (gitignored). venv ai/train/.venv (gitignored, CPU torch + ultralytics 8.4).

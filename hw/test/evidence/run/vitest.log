@@ -1,0 +1,15 @@
+npm notice run sitegate-web@0.1.0 test
+npm notice run vitest run
+
+ RUN  v3.2.7 /workspace/plans/sitegate-d/app/hw/app/web
+
+ ✓ tests/access.test.ts (4 tests) 4ms
+ ✓ tests/report.test.ts (6 tests) 15ms
+ ✓ tests/rules.test.ts (84 tests) 25ms
+ ✓ tests/auth.test.ts (7 tests) 207ms
+
+ Test Files  4 passed (4)
+      Tests  101 passed (101)
+   Start at  10:49:57
+   Duration  618ms (transform 172ms, setup 0ms, collect 281ms, tests 251ms, environment 0ms, prepare 597ms)
+
